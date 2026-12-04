@@ -404,3 +404,10 @@ to {
 .cmp-list{padding:0 22px 0 22px;font-size:15px;line-height:1.5}
 .cmp-src{font-size:11px;color:#888;padding:6px 14px 10px}
 .mindmap-board{padding-top:28px}
+
+.cmp-fig{margin:0;width:calc(50% - 6px);text-align:center;direction:ltr}
+.cmp-fig .cmp-img{width:100%}
+.cmp-fig figcaption{font-size:13px;font-weight:800;color:#2E7D32;margin-top:4px}
+.cmp-row{flex-wrap:wrap}
+.cmp-note{font-size:13px;color:#b26a00;background:#fff6e5;border-radius:8px;margin:6px 14px 12px;padding:8px 10px;line-height:1.5}
+.pl-line{font-size:15px;line-height:1.5}

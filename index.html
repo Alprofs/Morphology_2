@@ -8,10 +8,10 @@
     <link href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700;800&display=swap" rel="stylesheet">
     <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
     
-    <script src="revisionData.js?v=1"></script>
-    <script src="questionsBank.js?v=1"></script>
+    <script src="revisionData.js?v=2"></script>
+    <script src="questionsBank.js?v=2"></script>
 
-   <link rel="stylesheet" href="style.css?v=2">
+   <link rel="stylesheet" href="style.css?v=3">
 </head>
 
 <body>
@@ -33,9 +33,7 @@
             <button class="btn-sec" onclick="initQuiz('part1')">القسم الأول: التعرف على النبات من الصورة</button>
             <button class="btn-sec" onclick="initQuiz('part2')">القسم الثاني: الاسم بالكامل (Origins)</button>
             
-            <button class="btn-sec" onclick="initQuiz('part3')">القسم الثالث: عائلة النبات</button>
-            
-            <button class="btn-sec all" onclick="initQuiz('all')">امتحان شامل (الأقسام كلها)</button>
+            <button class="btn-sec all" onclick="initQuiz('all')">امتحان شامل (القسمين معاً)</button>
         </div>
 
         <div id="revision-screen" class="screen">
@@ -44,8 +42,8 @@
                 <span class="close-btn" onclick="goHome()">✕</span>
             </div>
             <div class="rev-tabs">
-                <button id="tab-type" class="rev-tab on" onclick="setRevMode('type')">By type</button>
-                <button id="tab-family" class="rev-tab" onclick="setRevMode('family')">By family</button>
+                <button id="tab-family" class="rev-tab on" onclick="setRevMode('family')">Family</button>
+                <button id="tab-type" class="rev-tab" onclick="setRevMode('type')">Type</button>
                 <button id="tab-compare" class="rev-tab" onclick="setRevMode('compare')">Compare</button>
             </div>
             <div class="mindmap-board" id="mindmap-container"></div>
@@ -104,7 +102,7 @@
             }
         };
 
-        let revMode = 'type';
+        let revMode = 'family';
         function setRevMode(m) {
             revMode = m;
             ['type','family','compare'].forEach(x => document.getElementById('tab-'+x).classList.toggle('on', x===m));
@@ -117,21 +115,18 @@
             return `<div class="branch origin" style="text-align:center;">
                 <div class="node-title" style="color:#2E7D32; font-size: 20px;">${p.name}</div>
                 <div class="node-content" style="direction: ltr;">${pic}
-                <div class="pl-line"><b>Origin:</b> <i>${p.sci}</i></div>
-                <div class="pl-line"><b>Family:</b> ${p.family}</div>
-                <div class="pl-line"><b>Type:</b> ${p.type}</div>
-                <div class="pl-line"><b>Part:</b> ${p.part}</div></div></div>`;
+                <div class="pl-line">${p.origin}</div></div></div>`;
         }
         function renderRevision() {
             const container = document.getElementById('mindmap-container');
             let html = '';
             if (revMode === 'compare') {
                 compareData.forEach(c => {
-                    const pics = c.imgs.map(i => `<img src="images/orig/${i}.jpg" class="cmp-img" loading="lazy">`).join('');
+                    const pics = c.imgs.map(i => `<figure class="cmp-fig"><img src="images/orig/${i.k}.jpg" class="cmp-img" loading="lazy"><figcaption>${i.n}</figcaption></figure>`).join('');
                     html += `<div class="mindmap-node"><div class="mindmap-title" style="background-color:#4CAF50;">${c.title}</div>
                         <div class="cmp-row">${pics}</div>
-                        <ul class="cmp-list" style="direction:ltr;text-align:left;">${c.points.map(x=>`<li>${x}</li>`).join('')}</ul>
-                        <div class="cmp-src" style="direction:ltr;">${c.src}</div></div>`;
+                        <ul class="cmp-list" style="direction:rtl;text-align:right;">${c.points.map(x=>`<li>${x}</li>`).join('')}</ul>
+                        <div class="cmp-note" style="direction:rtl;text-align:right;">${c.note}</div></div>`;
                 });
             } else {
                 const groups = {};

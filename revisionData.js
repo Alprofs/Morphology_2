@@ -5,9 +5,8 @@ const plantsData = [
   "key": "cascara",
   "name": "Cascara bark",
   "type": "Barks",
-  "sci": "Rhamnus purshiana",
   "family": "Rhamnaceae",
-  "part": "Dried stem bark",
+  "origin": "It is the dried stem bark of Rhamnus purshiana Family: Rhamnaceae",
   "imgs": [
    "cascare"
   ]
@@ -16,9 +15,8 @@ const plantsData = [
   "key": "frangula",
   "name": "Frangula Bark",
   "type": "Barks",
-  "sci": "Rhamnus frangula",
   "family": "Rhamnaceae",
-  "part": "Dried stem bark",
+  "origin": "It is the dried stem bark of Rhamnus frangula Family: Rhamnaceae",
   "imgs": [
    "frangula"
   ]
@@ -27,9 +25,8 @@ const plantsData = [
   "key": "cinchona",
   "name": "Cinchona bark",
   "type": "Barks",
-  "sci": "Cinchona succirubra, Cinchona calisaya, Cinchona ledgeriana and Cinchona officinalis",
   "family": "Rubiaceae",
-  "part": "Dried stem and root barks",
+  "origin": "It is the dried stem and root barks of Cinchona succirubra (red bark), Cinchona calisaya (Yellow bark) Cinchona ledgeriana (Brown bark) and Cinchona officinalis (pale bark) Family: Rubiaceae",
   "imgs": [
    "cinchona"
   ]
@@ -38,9 +35,8 @@ const plantsData = [
   "key": "cinnamon",
   "name": "Cinnamon Bark",
   "type": "Barks",
-  "sci": "Cinnamomum zeylanicum",
   "family": "Lauraceae",
-  "part": "Dried inner bark of the shoots of the coppiced trees",
+  "origin": "The dried inner bark of the shoots of the coppiced trees of Cinnamomum zeylanicum (Fam. Lauraceae)",
   "imgs": [
    "cinnamon"
   ]
@@ -49,9 +45,8 @@ const plantsData = [
   "key": "cassia",
   "name": "Cassia Bark",
   "type": "Barks",
-  "sci": "Cinnamomum cassia",
   "family": "Lauraceae",
-  "part": "Dried stem bark",
+  "origin": "The dried stem bark of Cinnamomum cassia Family: Lauraceae.",
   "imgs": [
    "cassia"
   ]
@@ -60,9 +55,8 @@ const plantsData = [
   "key": "quillaia",
   "name": "Quillaia Bark",
   "type": "Barks",
-  "sci": "Quillaia saponaria",
   "family": "Rosaceae",
-  "part": "Dried inner part of the bark",
+  "origin": "The dried inner part of the bark of Quillaia saponaria and other species of Quillaia family Rosaceae",
   "imgs": [
    "quillia"
   ]
@@ -71,18 +65,16 @@ const plantsData = [
   "key": "mentha",
   "name": "Mentha Herb-Peppermint",
   "type": "Herbs",
-  "sci": "Mentha piperita (Linn.)",
   "family": "Labiatae",
-  "part": "Dried aerial parts",
+  "origin": "It’s the dried over ground (aerial) parts of Mentha piperita (Linn.) Family : Labiatae.",
   "imgs": []
  },
  {
   "key": "thyme",
   "name": "Thyme herb",
   "type": "Herbs",
-  "sci": "Thymus vulgaris",
   "family": "Labiateae",
-  "part": "Dried aerial parts",
+  "origin": "Dried aerial parts of Thymus vulgaris Fam. Labiateae",
   "imgs": [
    "thyme"
   ]
@@ -91,9 +83,8 @@ const plantsData = [
   "key": "datura",
   "name": "Datura herb",
   "type": "Herbs",
-  "sci": "Datura stramonium",
   "family": "Solanaceae",
-  "part": "Dried aerial parts",
+  "origin": "Dried aerial parts of Datura stramonium Fam. Solanaceae",
   "imgs": [
    "datura"
   ]
@@ -102,9 +93,8 @@ const plantsData = [
   "key": "hyoscyamus",
   "name": "Hyoscyamus herb",
   "type": "Herbs",
-  "sci": "Hyoscyamus muticus",
   "family": "Solanaceae",
-  "part": "Dried aerial parts",
+  "origin": "Dried aerial parts of Hyoscyamus muticus Fam. Solanaceae",
   "imgs": [
    "hyoscyamus"
   ]
@@ -113,9 +103,8 @@ const plantsData = [
   "key": "vinca",
   "name": "Vinca Herb",
   "type": "Herbs",
-  "sci": "Catharanthus roseus",
   "family": "Apocyanaceae",
-  "part": "Dried whole plant",
+  "origin": "It’s the dried whole plant of Catharanthus roseus Family : Apocyanaceae",
   "imgs": [
    "vinca2",
    "vinica"
@@ -125,9 +114,8 @@ const plantsData = [
   "key": "lemongrass",
   "name": "Lemon grass",
   "type": "Herbs",
-  "sci": "Cymbopogon citratus",
   "family": "Gramineae (Poaceae)",
-  "part": "Whole plant",
+  "origin": "It is the whole plant of Cymbopogon citratus Family: Gramineae (Poaceae)",
   "imgs": [
    "lemongrass"
   ]
@@ -136,9 +124,8 @@ const plantsData = [
   "key": "ruta",
   "name": "Ruta herb",
   "type": "Herbs",
-  "sci": "Ruta graveolens",
   "family": "Rutaceae",
-  "part": "Dried aerial parts",
+  "origin": "Dried aerial parts of Ruta graveolens Fam. Rutaceae",
   "imgs": [
    "ruta"
   ]
@@ -147,18 +134,16 @@ const plantsData = [
   "key": "ginger",
   "name": "Ginger Rhizome",
   "type": "Rhizomes",
-  "sci": "Zingiber officinale",
   "family": "Zingiberaceae",
-  "part": "Dried scraped or unscraped rhizome",
+  "origin": "It is the dried scraped or unscraped rhizome of Zingiber officinale Family: Zingiberaceae",
   "imgs": []
  },
  {
   "key": "rhubarb",
   "name": "Rhubarb rhizome",
   "type": "Rhizomes",
-  "sci": "Rheum palmatum, Rheum officinale or other species of Rheum except Rheum raponticum",
   "family": "Polygonaceae",
-  "part": "Dried peeled rhizome",
+  "origin": "Dried peeled rhizome of Rheum palmatum , Rheum officinale or other species of Rheum species except Rheum raponticum Family: Polygonaceae",
   "imgs": [
    "rhubarb"
   ]
@@ -167,9 +152,8 @@ const plantsData = [
   "key": "curcuma",
   "name": "Curcuma Rhizome",
   "type": "Rhizomes",
-  "sci": "Curcuma longa (Long turmeric) or Curcuma domestica (Round turmeric)",
   "family": "Zingiberaceae",
-  "part": "Prepared rhizomes",
+  "origin": "It consists of the prepared rhizomes of Curcuma longa (Long turmeric), or Curcuma domestica (Round turmeric). Family: Zingiberaceae.",
   "imgs": [
    "curcuma"
   ]
@@ -178,9 +162,8 @@ const plantsData = [
   "key": "galangal",
   "name": "Galangal Rhizome",
   "type": "Rhizomes",
-  "sci": "Alpinia galanga",
   "family": "Zingiberaceae",
-  "part": "Dried rhizome",
+  "origin": "Dried Rhizome of Alpinia galanga Family: (Zingiberaceae)",
   "imgs": [
    "galangal"
   ]
@@ -189,9 +172,8 @@ const plantsData = [
   "key": "liquorice",
   "name": "Liquorice Root",
   "type": "Roots",
-  "sci": "Glycyrrhiza glabra Linn.",
   "family": "Leguminosae (Fabaceae)",
-  "part": "Dried peeled or unpeeled root and stolon",
+  "origin": "Liquorice consist of dried peeled or unpeeled root and stolon of Glycyrrhiza glabra Linn. Family: Leguminosae (Fabaceae)",
   "imgs": [
    "liquorice"
   ]
@@ -200,9 +182,8 @@ const plantsData = [
   "key": "calumba",
   "name": "Calumba Root",
   "type": "Roots",
-  "sci": "Jateorhiza palmata",
   "family": "Menispermaceae",
-  "part": "Dried transversely sliced roots",
+  "origin": "Dried transversely sliced roots of Jateorhiza palmata Fam: Menispermaceae",
   "imgs": [
    "calumba"
   ]
@@ -211,9 +192,8 @@ const plantsData = [
   "key": "senega",
   "name": "Senega Root",
   "type": "Roots",
-  "sci": "Polygala senega",
   "family": "Polygalaceae",
-  "part": "Dried root and root stock",
+  "origin": "Dried root and root stock of Polygala senega Fam: Polygalaceae",
   "imgs": [
    "senega"
   ]
@@ -222,9 +202,8 @@ const plantsData = [
   "key": "ginseng",
   "name": "Ginseng Root",
   "type": "Roots",
-  "sci": "Panax ginseng (Asian) and Panax quinquefolius (American)",
   "family": "Araliaceae",
-  "part": "Dried roots",
+  "origin": "Dried roots of Panax ginseng (Asian) And Panax quinquefolius (American) Fam: Araliaceae",
   "imgs": [
    "ginseng"
   ]
@@ -233,9 +212,8 @@ const plantsData = [
   "key": "rauwolfia",
   "name": "Rauwolfia root",
   "type": "Roots",
-  "sci": "Rauwolfia Serpentina Benth.",
   "family": "Apocynaceae",
-  "part": "Dried rhizomes and roots",
+  "origin": "Dried rhizomes and roots of the plant Rauwolfi a Serpentina Benth. Family: Apocynaceae",
   "imgs": [
    "rawwolfia"
   ]
@@ -244,9 +222,8 @@ const plantsData = [
   "key": "galls",
   "name": "Aleppo Galls – Oak Galls",
   "type": "Galls",
-  "sci": "Quercus infectoria",
   "family": "Fagaceae",
-  "part": "Pathological outgrowth caused by the eggs of the gall-wasp Alderia tinctoriae (Fam. Cynipidae) on the young twigs, collected before the insect escapes (blue galls)",
+  "origin": "Pathological outgrowth as a result of the deposition of the eggs of the gall-wasp Alderia tinctoriae (Fam. Cynipidae) on the young twigs of Quercus infectoria (Fagaceae). They are Collected before the escape of the insect and known as blue galls.",
   "imgs": [
    "galls",
    "galls2"
@@ -256,9 +233,8 @@ const plantsData = [
   "key": "myrrh",
   "name": "Myrrh, Gummiresina Myrrha",
   "type": "Unorganized drugs",
-  "sci": "Commiphora molmol",
   "family": "Burseraceae",
-  "part": "Oleo-gum-resin from the stems and branches",
+  "origin": "An oleo-gum-resin obtained from the stems and branches of Commiphora molmol, Family: Burseraceae.",
   "imgs": [
    "myrrh"
   ]
@@ -267,9 +243,8 @@ const plantsData = [
   "key": "asafoedita",
   "name": "Asafoedita",
   "type": "Unorganized drugs",
-  "sci": "Ferula asafoedita",
   "family": "Umbellifereae",
-  "part": "Oleo-gum-resin obtained by incisions of living rhizomes and roots",
+  "origin": "It is the oleo-gum-resin obtained by incisions of living rhizomes and roots of Ferula asafoedita, Fam. Umbellifereae",
   "imgs": [
    "asafoedita"
   ]
@@ -278,9 +253,8 @@ const plantsData = [
   "key": "agar",
   "name": "Agar",
   "type": "Dried extracts",
-  "sci": "Species of Gelidium, especially G. elegans and G. amansii (red algae, class Rhodophyceae)",
   "family": "Gelidiaceae",
-  "part": "Bleached and dried product from a decoction of red algae",
+  "origin": "It is the bleached and dried product obtained by concentrating a decoction made from various species of algae belonging to the class Rhodophyceae (red algae). Agar from Japan is made chiefly from species of Gelidium, especially G. elegans and G. amansil, Family: Gelidiaceae.",
   "imgs": [
    "agar"
   ]
@@ -289,9 +263,8 @@ const plantsData = [
   "key": "gelatin",
   "name": "Gelatin",
   "type": "Dried extracts",
-  "sci": "Collagenous tissues of animals (skin, tendons, ligaments and bones)",
   "family": "Animal origin",
-  "part": "Protein obtained by boiling the tissues with water, evaporating and drying",
+  "origin": "It is the protein obtained by boiling the collagenous tissues of animals such as skin, tendons, ligaments and bones with water, evaporating the aqueous extract and drying the residue in air.",
   "imgs": [
    "galetine"
   ]
@@ -300,9 +273,8 @@ const plantsData = [
   "key": "aloe",
   "name": "Aloe",
   "type": "Dried juice",
-  "sci": "Aloe vera",
   "family": "Liliaceae",
-  "part": "Solid residue from evaporating the juice of the cut leaves",
+  "origin": "It is the solid residue obtained by evaporating the juice which drains from the cut leaves of Aloe vera Family: Liliaceae",
   "imgs": [
    "aloes"
   ]
@@ -310,100 +282,168 @@ const plantsData = [
 ];
 const compareData = [
  {
-  "title": "Cinnamon vs Cassia",
+  "title": "Cinnamon / Cassia",
   "imgs": [
-   "cinnamon",
-   "cassia"
+   {
+    "k": "cinnamon",
+    "n": "Cinnamon Bark"
+   },
+   {
+    "k": "cassia",
+    "n": "Cassia Bark"
+   }
   ],
   "points": [
-   "Both are Lauraceae, genus Cinnamomum.",
-   "Cinnamon: dried inner bark of the shoots of the coppiced trees (C. zeylanicum). Thin, smooth, yellowish to reddish-brown. The quill is filled with concentric layers of shorter pieces, soft and pliable.",
-   "Cassia: dried stem bark (C. cassia). Single thick layer of rough, hard, darker reddish-brown bark forming a hollow pipe with inwardly curling edges."
+   "الاتنين لحاء (قلف) من نفس الجنس Cinnamomum ومن عائلة Lauraceae.",
+   "Cinnamon: القلف الداخلي المجفف لفروع الأشجار المقطوعة، من نبات Cinnamomum zeylanicum.",
+   "Cassia: قلف الساق المجفف، من نبات Cinnamomum cassia."
   ],
-  "src": "Quill description: Moragoda, Oxford Symposium, oxfordsymposium.org.uk/wp-content/uploads/2020/06/Moragoda.pdf"
+  "note": "للمراجعة: الفرق في الشكل (Cinnamon رقيق وناعم ومتعدد الطبقات ولونه أصفر لبني محمر، و Cassia سميك وخشن وأغمق ومجوف) مأخوذ من مصدر خارجي: oxfordsymposium.org.uk/wp-content/uploads/2020/06/Moragoda.pdf وليس من الشيت."
  },
  {
-  "title": "Cascara vs Frangula",
+  "title": "Cascara / Frangula",
   "imgs": [
-   "cascare",
-   "frangula"
+   {
+    "k": "cascare",
+    "n": "Cascara bark"
+   },
+   {
+    "k": "frangula",
+    "n": "Frangula Bark"
+   }
   ],
   "points": [
-   "Both are stem barks of Rhamnus species, family Rhamnaceae.",
-   "Cascara: Rhamnus purshiana. In the photo: small broken chips.",
-   "Frangula: Rhamnus frangula. In the photo: long pieces with a red-brown inner surface."
+   "الاتنين قلف ساق (stem bark) من جنس Rhamnus ومن عائلة Rhamnaceae.",
+   "Cascara: من نبات Rhamnus purshiana.",
+   "Frangula: من نبات Rhamnus frangula.",
+   "من الصور: Cascara قطع صغيرة مكسورة، و Frangula قطع طويلة سطحها الداخلي أحمر بني."
   ],
-  "src": "Species, family and part from the course sheet. Appearance from the sample photos."
+  "note": "للمراجعة: وصف الشكل من الصور فقط وليس من الشيت."
  },
  {
-  "title": "Ginger vs Curcuma vs Galangal",
+  "title": "Ginger / Curcuma / Galangal",
   "imgs": [
-   "curcuma",
-   "galangal"
+   {
+    "k": "curcuma",
+    "n": "Curcuma Rhizome"
+   },
+   {
+    "k": "galangal",
+    "n": "Galangal Rhizome"
+   }
   ],
   "points": [
-   "All three are rhizomes of Zingiberaceae.",
-   "Ginger: Zingiber officinale, dried scraped or unscraped rhizome.",
-   "Curcuma: Curcuma longa or Curcuma domestica, prepared rhizomes. In the photo: yellow fingers.",
-   "Galangal: Alpinia galanga, dried rhizome. In the photo: red-orange, branched, with ring marks."
+   "التلاتة ريزومات (rhizomes) من عائلة Zingiberaceae.",
+   "Ginger: ريزوم مجفف مقشور أو غير مقشور، من نبات Zingiber officinale.",
+   "Curcuma: ريزومات محضّرة من Curcuma longa (الكركم الطويل) أو Curcuma domestica (الكركم المدور).",
+   "Galangal: ريزوم مجفف من نبات Alpinia galanga.",
+   "من الصور: Curcuma أصفر، و Galangal أحمر برتقالي ومتفرع وعليه حلقات."
   ],
-  "src": "Species and part from the course sheet. Appearance from the sample photos. The Ginger photo is still pending."
+  "note": "للمراجعة: وصف الشكل من الصور فقط. صورة Ginger لسه مش موجودة."
  },
  {
-  "title": "Datura vs Hyoscyamus",
+  "title": "Datura / Hyoscyamus",
   "imgs": [
-   "datura",
-   "hyoscyamus"
+   {
+    "k": "datura",
+    "n": "Datura herb"
+   },
+   {
+    "k": "hyoscyamus",
+    "n": "Hyoscyamus herb"
+   }
   ],
   "points": [
-   "Both are dried aerial parts, family Solanaceae.",
-   "Datura: Datura stramonium. In the photo: green leaves with lobed, toothed margin.",
-   "Hyoscyamus: Hyoscyamus muticus. In the photo: pale grey-green leaf, whitish midrib, smooth outline."
+   "الاتنين أجزاء هوائية مجففة (aerial parts) من عائلة Solanaceae.",
+   "Datura: من نبات Datura stramonium.",
+   "Hyoscyamus: من نبات Hyoscyamus muticus.",
+   "من الصور: ورقة Datura خضراء بحافة مفصصة مسننة، وورقة Hyoscyamus رمادية خضراء فاتحة وعرقها الوسطي أبيض وحافتها ملساء."
   ],
-  "src": "Species, family and part from the course sheet. Appearance from the sample photos."
+  "note": "للمراجعة: وصف الأوراق من الصور فقط."
  },
  {
-  "title": "Myrrh vs Asafoedita",
+  "title": "Myrrh / Asafoedita",
   "imgs": [
-   "myrrh",
-   "asafoedita"
+   {
+    "k": "myrrh",
+    "n": "Myrrh"
+   },
+   {
+    "k": "asafoedita",
+    "n": "Asafoedita"
+   }
   ],
   "points": [
-   "Both are oleo-gum-resins.",
-   "Myrrh: from the stems and branches of Commiphora molmol, family Burseraceae.",
-   "Asafoedita: by incisions of living rhizomes and roots of Ferula asafoedita, family Umbellifereae."
+   "الاتنين oleo-gum-resin.",
+   "Myrrh: بتتحصل من سيقان وفروع نبات Commiphora molmol، عائلة Burseraceae.",
+   "Asafoedita: بتتحصل بعمل شقوق في الريزومات والجذور الحية لنبات Ferula asafoedita، عائلة Umbellifereae."
   ],
-  "src": "From the course sheet."
+  "note": "كل المعلومات من الشيت."
  },
  {
-  "title": "Agar vs Gelatin",
+  "title": "Agar / Gelatin",
   "imgs": [
-   "agar",
-   "galetine"
+   {
+    "k": "galetine",
+    "n": "Gelatin"
+   },
+   {
+    "k": "agar",
+    "n": "Agar"
+   }
   ],
   "points": [
-   "Both are dried extracts used as gelling agents.",
-   "Agar: from red algae (class Rhodophyceae), mainly Gelidium species, family Gelidiaceae.",
-   "Gelatin: a protein from boiling the collagenous tissues of animals (skin, tendons, ligaments, bones)."
+   "الاتنين مستخلصات مجففة (dried extracts) بتتحول لجيلي.",
+   "Agar: منتج مبيّض ومجفف من مغلي طحالب حمراء (class Rhodophyceae)، خصوصاً Gelidium، عائلة Gelidiaceae. يعني مصدره نباتي.",
+   "Gelatin: بروتين بيتحصل عليه بغلي الأنسجة الكولاجينية للحيوانات (جلد، أوتار، أربطة، عظام). يعني مصدره حيواني."
   ],
-  "src": "From the course sheet. Algae vs animal source: masterclass.com/articles/agar-vs-gelatin"
+  "note": "كل المعلومات من الشيت."
  },
  {
-  "title": "The roots",
+  "title": "Ginseng / Senega / Rauwolfia",
   "imgs": [
-   "liquorice",
-   "calumba",
-   "senega",
-   "ginseng",
-   "rawwolfia"
+   {
+    "k": "ginseng",
+    "n": "Ginseng Root"
+   },
+   {
+    "k": "senega",
+    "n": "Senega Root"
+   },
+   {
+    "k": "rawwolfia",
+    "n": "Rauwolfia root"
+   }
   ],
   "points": [
-   "Liquorice: root and stolon, peeled or unpeeled.",
-   "Calumba: transversely sliced roots.",
-   "Senega: root and root stock.",
-   "Ginseng: dried roots.",
-   "Rauwolfia: dried rhizomes and roots."
+   "التلاتة جذور رفيعة بنية متشابهة في الشكل.",
+   "Ginseng: جذور مجففة من Panax ginseng (الآسيوي) و Panax quinquefolius (الأمريكي)، عائلة Araliaceae.",
+   "Senega: جذر وساق جذرية (root and root stock) مجففين من Polygala senega، عائلة Polygalaceae.",
+   "Rauwolfia: ريزومات وجذور مجففة، عائلة Apocynaceae."
   ],
-  "src": "From the course sheet."
+  "note": "للمراجعة: تشابه الشكل من الصور، والباقي من الشيت."
+ },
+ {
+  "title": "Liquorice / Calumba / Rhubarb",
+  "imgs": [
+   {
+    "k": "liquorice",
+    "n": "Liquorice Root"
+   },
+   {
+    "k": "calumba",
+    "n": "Calumba Root"
+   },
+   {
+    "k": "rhubarb",
+    "n": "Rhubarb rhizome"
+   }
+  ],
+  "points": [
+   "Liquorice: جذر وساق أرضية (stolon) مجففين، مقشرين أو غير مقشرين، من Glycyrrhiza glabra، عائلة Leguminosae (Fabaceae).",
+   "Calumba: جذور مجففة مقطعة عرضياً إلى شرائح، من Jateorhiza palmata، عائلة Menispermaceae.",
+   "Rhubarb: ريزوم مجفف مقشر (مش جذر) من جنس Rheum، عائلة Polygonaceae."
+  ],
+  "note": "للمراجعة: اختيار المجموعة بناءً على الشكل من الصور."
  }
 ];
