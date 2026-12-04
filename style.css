@@ -37,17 +37,12 @@ body{margin:0;background:var(--bg);color:var(--text);height:100vh;width:100vw;ov
 .mindmap-title{align-self:flex-start;font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:.8px;color:var(--bd);background:#EBF8FF;border:2px solid var(--b);border-radius:999px;padding:5px 14px;margin-bottom:14px}
 .branch-grid{display:flex;flex-direction:column;width:100%;gap:14px}
 .plant-card{width:100%;background:#fff;border:2px solid var(--bc);border-radius:18px;padding:12px 12px 16px;text-align:left}
-.plant-card .rev-img{display:block;width:100%;height:auto;border-radius:12px}
+.plant-card .img-box{margin-bottom:0}
 .plant-name{font-size:20px;font-weight:900;color:var(--text);margin:12px 4px 4px;text-align:center}
 .plant-origin{font-size:13px;font-weight:600;color:var(--muted);line-height:1.5;margin:0 4px;text-align:center}
 .plant-origin i{font-weight:700;color:var(--text)}
 .img-pending{border:2px dashed #bbb;color:#888;border-radius:8px;padding:34px 8px;margin:10px 0;font-weight:700;text-align:center}
-.cmp-row{display:flex;gap:6px;justify-content:center;margin:4px 0 10px;width:100%}
-.vs-row{flex-wrap:nowrap;align-items:center;direction:ltr}
-.cmp-fig{margin:0;width:42%;text-align:center}
-.cmp-fig .cmp-img{width:100%;height:auto;max-height:200px;object-fit:cover;border-radius:12px;border:2px solid var(--bc)}
 .cmp-fig figcaption{font-size:13px;font-weight:800;color:var(--text);margin-top:6px}
-.vs-circle{flex:0 0 auto;width:44px;height:44px;border-radius:50%;background:var(--r);color:#fff;font-weight:800;font-size:15px;display:flex;align-items:center;justify-content:center;border-bottom:4px solid var(--rd)}
 .cmp-list{padding:0 22px;font-size:15px;line-height:1.6;font-weight:600;width:100%}
 .pl-line i u{font-style:italic;text-decoration:underline}
 /* quiz */
@@ -89,3 +84,23 @@ body{margin:0;background:var(--bg);color:var(--text);height:100vh;width:100vw;ov
 #mindmap-container .mindmap-title{color:var(--cd);background:var(--cl);border-color:var(--c)}
 #mindmap-container .plant-card{border-color:var(--cl);background:#fff}
 #mindmap-container .plant-name{color:var(--cd)}
+
+/* image placeholders */
+.img-box{position:relative;width:100%;background:#ECECEC;border-radius:12px;overflow:hidden}
+.img-box::before{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 30%,rgba(255,255,255,.7) 50%,transparent 70%);background-size:200% 100%;animation:shimmer 1.3s linear infinite}
+.img-box img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .35s ease}
+.img-box img.loaded{opacity:1}
+.img-box:has(img.loaded)::before{display:none}
+.img-box.failed::before{animation:none;background:repeating-linear-gradient(45deg,#eee,#eee 8px,#f6f6f6 8px,#f6f6f6 16px)}
+.q-box{margin:14px auto 0}
+@keyframes shimmer{from{background-position:200% 0}to{background-position:-200% 0}}
+/* compare */
+.cmp-row{position:relative;display:flex;width:100%;margin:6px 0 14px;direction:ltr;align-items:flex-start}
+.cmp-fig{margin:0;width:50%;text-align:center}
+.cmp-box{aspect-ratio:3/4;border-radius:0}
+.cmp-l .cmp-box{clip-path:polygon(0 0,94.9% 0%,100.0% 10%,93.6% 20%,98.7% 30%,93.6% 40%,100.0% 50%,94.9% 60%,100.0% 70%,93.6% 80%,98.7% 90%,93.6% 100%,0 100%)}
+.cmp-r .cmp-box{clip-path:polygon(6.3% 0%,1.2% 10%,7.6% 20%,2.5% 30%,7.6% 40%,1.2% 50%,6.3% 60%,1.2% 70%,7.6% 80%,2.5% 90%,7.6% 100%,100% 100%,100% 0)}
+.cmp-fig figcaption{font-size:13px;font-weight:800;color:var(--text);margin-top:8px}
+.vs-text{position:absolute;left:50%;top:38%;transform:translate(-50%,-50%);font-size:46px;font-weight:900;color:#fff;letter-spacing:1px;text-shadow:0 2px 0 var(--rd),0 4px 10px rgba(0,0,0,.55),2px 0 0 var(--rd),-2px 0 0 var(--rd);z-index:3;pointer-events:none}
+.cmp-list,.cmp-list li{font-family:'Cairo','Almarai',sans-serif;font-size:16px;font-weight:600;line-height:1.9}
+.cmp-list b,.cmp-list i{font-family:inherit}

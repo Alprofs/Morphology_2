@@ -5,13 +5,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
     <title>Pharmacognosy Morphology 2</title>
-    <link href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700;800&family=Fredoka:wght@500;600;700&family=Poppins:wght@500;700;800;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700;800&family=Fredoka:wght@500;600;700&family=Cairo:wght@500;700;800&family=Poppins:wght@500;700;800;900&display=swap" rel="stylesheet">
     <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
     
+    <script src="dims.js?v=1"></script>
     <script src="revisionData.js?v=5"></script>
-    <script src="questionsBank.js?v=5"></script>
+    <script src="questionsBank.js?v=6"></script>
 
-   <link rel="stylesheet" href="style.css?v=9">
+   <link rel="stylesheet" href="style.css?v=10">
 </head>
 
 <body>
@@ -120,9 +121,20 @@
             ['type','family'].forEach(x => document.getElementById('tab-'+x).classList.toggle('on', x===m));
             renderRevision();
         }
+        function imgBox(k, cls) {
+            const d = IMGDIM['orig/' + k] || [3, 4];
+            return `<div class="img-box ${cls || ''}" style="aspect-ratio:${d[0]}/${d[1]}"><img src="images/orig/${k}.jpg" width="${d[0]}" height="${d[1]}" loading="lazy" decoding="async" onload="this.classList.add('loaded')" onerror="this.parentNode.classList.add('failed')"></div>`;
+        }
+        function wrapQ(html) {
+            return html.replace(/<img src='images\/clean\/([^']+)\.jpg'[^>]*>/g, (m, k) => {
+                const d = IMGDIM['clean/' + k] || [3, 4];
+                const mw = Math.round(250 * d[0] / d[1]);
+                return `<div class="img-box q-box" style="aspect-ratio:${d[0]}/${d[1]};width:min(100%,${mw}px)"><img src="images/clean/${k}.jpg" width="${d[0]}" height="${d[1]}" decoding="async" onload="this.classList.add('loaded')" onerror="this.parentNode.classList.add('failed')"></div>`;
+            });
+        }
         function plantCard(p) {
             const pic = p.imgs.length
-                ? p.imgs.map(i => `<img src="images/orig/${i}.jpg" class="rev-img" loading="lazy">`).join('')
+                ? p.imgs.map(i => imgBox(i)).join('')
                 : `<div class="img-pending">Photo pending</div>`;
             return `<div class="plant-card">${pic}<div class="plant-name">${p.name}</div><div class="plant-origin">${p.origin}</div></div>`;
         }
@@ -148,10 +160,9 @@
 
         function openCompare() {
             const c = document.getElementById('compare-container');
-            const box = (x) => x.imgs ? '' : `<figure class="cmp-fig">${
-                x.k ? `<img src="images/orig/${x.k}.jpg" class="cmp-img" loading="lazy" onerror="this.outerHTML='<div class=img-pending>Photo pending</div>'">` : ''}<figcaption>${x.n}</figcaption></figure>`;
-            c.innerHTML = compareData.map(d => `<div class="mindmap-node"><div class="mindmap-title" >${d.title}</div>
-                <div class="cmp-row vs-row">${box(d.a)}<div class="vs-circle">VS</div>${box(d.b)}</div>
+            const side = (x, cls) => `<figure class="cmp-fig ${cls}"><div class="img-box cmp-box">${x.k ? `<img src="images/orig/${x.k}.jpg" loading="lazy" decoding="async" onload="this.classList.add('loaded')" onerror="this.parentNode.classList.add('failed')">` : ''}</div><figcaption>${x.n}</figcaption></figure>`;
+            c.innerHTML = compareData.map(d => `<div class="mindmap-node cmp-node"><div class="mindmap-title">${d.title}</div>
+                <div class="cmp-row vs-row">${side(d.a, 'cmp-l')}${side(d.b, 'cmp-r')}<div class="vs-text">VS</div></div>
                 <ul class="cmp-list" dir="rtl" style="direction:rtl;text-align:right;">${d.lines.map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
             document.querySelectorAll('.screen').forEach(s => s.classList.remove('active'));
             document.getElementById('compare-screen').classList.add('active');
@@ -225,7 +236,7 @@
         function loadQuestion() {
             updateProgressUI();
             const qData = currentRoundQuestions[currentIndex];
-            document.getElementById('q-txt').innerHTML = `<span style="color:#1899D6; font-weight:800;">Q${currentIndex + 1}:</span> ${qData.q}`;
+            document.getElementById('q-txt').innerHTML = `<span style="color:#1899D6; font-weight:800;">Q${currentIndex + 1}:</span> ${wrapQ(qData.q)}`;
 
             const box = document.getElementById('opt-box');
             const curtainBox = document.getElementById('essay-curtain');
