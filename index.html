@@ -8,10 +8,10 @@
     <link href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700;800&display=swap" rel="stylesheet">
     <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
     
-    <script src="revisionData.js?v=2"></script>
-    <script src="questionsBank.js?v=2"></script>
+    <script src="revisionData.js?v=3"></script>
+    <script src="questionsBank.js?v=3"></script>
 
-   <link rel="stylesheet" href="style.css?v=3">
+   <link rel="stylesheet" href="style.css?v=4">
 </head>
 
 <body>
@@ -20,8 +20,10 @@
 
         <div id="home-screen" class="screen active">
             <h1 style="color:#4CAF50; font-size: 36px; margin-bottom: 40px; text-align: center;">Pharmacognosy<br>Morphology 2</h1>
-            <button class="btn-main" onclick="openRevision()">المراجعة السريعة</button>
-            <button class="btn-main" onclick="openSectionSelect()">أسئلة الـ MCQ</button>
+            <button class="btn-main" onclick="openRevision()">المراجعة</button>
+            <button class="btn-main" onclick="openCompare()">المقارنات</button>
+            <button class="btn-main" onclick="initQuiz('part1')">أسئلة: اسم النبات من الصورة</button>
+            <button class="btn-main" onclick="initQuiz('part2')">أسئلة: الأوريجن كامل</button>
         </div>
 
         <div id="section-select-screen" class="screen">
@@ -38,15 +40,22 @@
 
         <div id="revision-screen" class="screen">
             <div class="rev-header">
-                <h2 style="margin:0; color:#4CAF50; font-size: 26px;">المراجعة (Plants Origin)</h2>
+                <h2 style="margin:0; color:#4CAF50; font-size: 26px;">المراجعة</h2>
                 <span class="close-btn" onclick="goHome()">✕</span>
             </div>
             <div class="rev-tabs">
                 <button id="tab-family" class="rev-tab on" onclick="setRevMode('family')">Family</button>
                 <button id="tab-type" class="rev-tab" onclick="setRevMode('type')">Type</button>
-                <button id="tab-compare" class="rev-tab" onclick="setRevMode('compare')">Compare</button>
             </div>
             <div class="mindmap-board" id="mindmap-container"></div>
+        </div>
+
+        <div id="compare-screen" class="screen">
+            <div class="rev-header">
+                <h2 style="margin:0; color:#4CAF50; font-size: 26px;">المقارنات</h2>
+                <span class="close-btn" onclick="goHome()">✕</span>
+            </div>
+            <div class="mindmap-board" id="compare-container"></div>
         </div>
 
         <div id="quiz-screen" class="screen">
@@ -56,7 +65,7 @@
                     <div id="bar" class="progress-bar-fill" style="background-color: #4CAF50;"></div>
                 </div>
                 <div id="counter" style="font-weight: 800; min-width: 60px; font-size: 18px; direction: ltr; text-align: center;">0/0</div>
-                <span id="study-mode-toggle" class="close-btn mode-btn" onclick="toggleStudyMode()" title="إخفاء الإجابات / Hide answers">إخفاء</span>
+                <span id="study-mode-toggle" class="close-btn mode-btn mode-on" onclick="toggleStudyMode()" title="Hide / show options"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.94 17.94A10.9 10.9 0 0 1 12 19C5 19 1 12 1 12a18.5 18.5 0 0 1 5.06-5.94M9.9 4.24A9.1 9.1 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19M14.12 14.12A3 3 0 1 1 9.88 9.88"/><line x1="1" y1="1" x2="23" y2="23"/></svg></span>
             </div>
 
             <div id="round-info">الجولة (1)</div>
@@ -92,7 +101,7 @@
         let currentRoundQuestions = [];
         let currentIndex = 0;
         let currentRound = 1;
-        let isEssayMode = false; // وضع إخفاء الإجابات (الستارة)
+        let isEssayMode = true; // وضع إخفاء الإجابات (الستارة)
 
         window.onload = () => { 
             if(typeof plantsData !== 'undefined') {
@@ -102,10 +111,11 @@
             }
         };
 
+        const EYE_ON = `<svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12z"/><circle cx="12" cy="12" r="3"/></svg>`; const EYE_OFF = `<svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.94 17.94A10.9 10.9 0 0 1 12 19C5 19 1 12 1 12a18.5 18.5 0 0 1 5.06-5.94M9.9 4.24A9.1 9.1 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19M14.12 14.12A3 3 0 1 1 9.88 9.88"/><line x1="1" y1="1" x2="23" y2="23"/></svg>`;
         let revMode = 'family';
         function setRevMode(m) {
             revMode = m;
-            ['type','family','compare'].forEach(x => document.getElementById('tab-'+x).classList.toggle('on', x===m));
+            ['type','family'].forEach(x => document.getElementById('tab-'+x).classList.toggle('on', x===m));
             renderRevision();
         }
         function plantCard(p) {
@@ -120,14 +130,7 @@
         function renderRevision() {
             const container = document.getElementById('mindmap-container');
             let html = '';
-            if (revMode === 'compare') {
-                compareData.forEach(c => {
-                    const pics = c.imgs.map(i => `<figure class="cmp-fig"><img src="images/orig/${i.k}.jpg" class="cmp-img" loading="lazy"><figcaption>${i.n}</figcaption></figure>`).join('');
-                    html += `<div class="mindmap-node"><div class="mindmap-title" style="background-color:#4CAF50;">${c.title}</div>
-                        <div class="cmp-row">${pics}</div>
-                        <ul class="cmp-list" style="direction:rtl;text-align:right;">${c.points.map(x=>`<li>${x}</li>`).join('')}</ul>
-                        <div class="cmp-note" style="direction:rtl;text-align:right;">${c.note}</div></div>`;
-                });
+            if (false) {
             } else {
                 const groups = {};
                 plantsData.forEach(p => { const k = revMode === 'type' ? p.type : p.family; (groups[k] = groups[k] || []).push(p); });
@@ -140,6 +143,17 @@
                 });
             }
             container.innerHTML = html;
+        }
+
+        function openCompare() {
+            const c = document.getElementById('compare-container');
+            const box = (x) => x.imgs ? '' : `<figure class="cmp-fig">${
+                x.k ? `<img src="images/orig/${x.k}.jpg" class="cmp-img" loading="lazy" onerror="this.outerHTML='<div class=img-pending>Photo pending</div>'">` : ''}<figcaption>${x.n}</figcaption></figure>`;
+            c.innerHTML = compareData.map(d => `<div class="mindmap-node"><div class="mindmap-title" style="background-color:#4CAF50;">${d.title}</div>
+                <div class="cmp-row vs-row">${box(d.a)}<div class="vs-circle">VS</div>${box(d.b)}</div>
+                <ul class="cmp-list" style="direction:rtl;text-align:right;">${d.lines.map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
+            document.querySelectorAll('.screen').forEach(s => s.classList.remove('active'));
+            document.getElementById('compare-screen').classList.add('active');
         }
 
         function goHome() {
@@ -235,7 +249,7 @@
             validIndices.forEach(originalIdx => {
                 const btn = document.createElement('div');
                 btn.className = 'option-btn';
-                btn.innerHTML = qData.opts[originalIdx];
+                btn.innerHTML = `<span style="display:block;width:100%">${qData.opts[originalIdx]}</span>`;
 
                 if (qData.userAnswerIndex === null) {
                     btn.classList.add('active-click');
@@ -261,7 +275,7 @@
             isEssayMode = !isEssayMode;
             const btn = document.getElementById('study-mode-toggle');
             btn.classList.toggle('mode-on', isEssayMode);
-            btn.innerText = isEssayMode ? 'إظهار' : 'إخفاء';
+            btn.innerHTML = isEssayMode ? EYE_OFF : EYE_ON;
             if (currentRoundQuestions.length) loadQuestion();
         }
 

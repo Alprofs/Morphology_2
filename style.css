@@ -411,3 +411,11 @@ to {
 .cmp-row{flex-wrap:wrap}
 .cmp-note{font-size:13px;color:#b26a00;background:#fff6e5;border-radius:8px;margin:6px 14px 12px;padding:8px 10px;line-height:1.5}
 .pl-line{font-size:15px;line-height:1.5}
+
+.vs-row{flex-wrap:nowrap;align-items:center;justify-content:center;gap:4px;direction:ltr}
+.vs-row .cmp-fig{width:42%}
+.vs-circle{flex:0 0 auto;width:44px;height:44px;border-radius:50%;background:#E53935;color:#fff;font-weight:800;font-size:15px;display:flex;align-items:center;justify-content:center;box-shadow:0 3px 0 #b71c1c}
+.pl-line i u{font-style:italic;text-decoration:underline}
+.mode-btn svg{vertical-align:middle}
+.mode-btn{color:#888}
+.mode-btn.mode-on{color:#12D11E}
