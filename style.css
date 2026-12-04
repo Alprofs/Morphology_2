@@ -1,9 +1,9 @@
  :root {
-    --bg-color: #F0F4F8;
+    --bg-color: #FAF8F3;
     --btn-green: #12D11E;
-    --btn-green-dark: #0fb319;
-    --btn-blue: #2196F3;
-    --btn-blue-dark: #1976D2;
+    --btn-green-dark: #0A7A12;
+    --btn-blue: #757575;
+    --btn-blue-dark: #4F4F4F;
     --btn-orange: #FF9800;
     --btn-orange-dark: #F57C00;
     --correct-bg: #E8F5E9;
@@ -11,7 +11,7 @@
     --wrong-bg: #FFEBEE;
     --wrong-border: #C62828;
     --progress-yellow: #FFC107;
-    --grey-border: #B0BEC5;
+    --grey-border: #CFCBC0;
 }
 * {
     box-sizing: border-box;
@@ -109,7 +109,7 @@ body {
     background: var(--bg-color);
     padding: 15px 0;
     z-index: 10;
-    border-bottom: 2px solid #ccc;
+    border-bottom: 2px solid #d8d4c8;
 }
 .mindmap-board {
     width: 100%;
@@ -131,7 +131,7 @@ body {
     align-items: center;
 }
 .mindmap-title {
-    background: #2196F3;
+    background: #12D11E;
     color: white;
     font-size: 24px;
     font-weight: 800;
@@ -140,7 +140,7 @@ body {
     text-align: center;
     margin-top: -45px;
     margin-bottom: 20px;
-    box-shadow: 0 6px 0 #1976D2;
+    box-shadow: 0 6px 0 #0A7A12;
     direction: ltr;
 }
 .branch-grid {
@@ -175,8 +175,8 @@ body {
     display: inline-block;
 }
 .branch.origin {
-    background: #E3F2FD;
-    border-right: 8px solid #2196F3;
+    background: #F1F8E9;
+    border-right: 8px solid #12D11E;
 }
 .branch.key {
     background: #FFF3E0;
@@ -224,7 +224,7 @@ body {
     width: 100%;
     text-align: center;
     margin-bottom: 15px;
-    color: #1976D2;
+    color: #0A7A12;
     font-weight: 800;
     font-size: 20px;
 }
@@ -328,8 +328,8 @@ body {
     box-shadow: 0 0px 0 transparent;
 }
 .nav-btn:disabled {
-    background: #B0BEC5;
-    box-shadow: 0 6px 0 #90A4AE;
+    background: #CFCBC0;
+    box-shadow: 0 6px 0 #A8A498;
     cursor: not-allowed;
     opacity: 0.7;
 }
@@ -387,7 +387,7 @@ to {
 /* ===== Hide-answers (curtain) mode ===== */
 .mode-btn { font-size: 14px; font-weight: 800; white-space: nowrap; padding: 0 8px; } .mode-btn.mode-on { color: #12D11E; }
 .curtain-container { width: 100%; margin-top: 14px; margin-bottom: 110px; background: #fff; border: 3px solid var(--grey-border); border-radius: 22px; overflow: hidden; }
-.curtain-cover { background: linear-gradient(135deg, #2196F3, #1976D2); color: #fff; text-align: center; cursor: pointer; min-height: 75px; padding: 20px; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 16px; }
+.curtain-cover { background: linear-gradient(135deg, #12D11E, #0fb319); color: #fff; text-align: center; cursor: pointer; min-height: 75px; padding: 20px; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 16px; }
 .curtain-revealed-data { display: none; padding: 22px; }
 .answer-chip { display: inline-block; padding: 4px 12px; background: var(--correct-bg); color: var(--correct-border); border-radius: 10px; font-size: 12px; font-weight: 800; margin-bottom: 8px; }
 .curtain-revealed-data h3 { font-size: 20px; font-weight: 900; margin: 0 0 10px; }
@@ -395,8 +395,8 @@ to {
 
 /* Morphology revision extras */
 .rev-tabs{display:flex;gap:8px;margin:10px 0;direction:ltr}
-.rev-tab{flex:1;padding:10px;border:2px solid #4CAF50;background:#fff;color:#4CAF50;border-radius:12px;font-weight:800;font-size:15px;font-family:inherit}
-.rev-tab.on{background:#4CAF50;color:#fff}
+.rev-tab{flex:1;padding:10px;border:2px solid #12D11E;background:#fff;color:#0A7A12;border-radius:12px;font-weight:800;font-size:15px;font-family:inherit}
+.rev-tab.on{background:#12D11E;color:#fff}
 .pl-line{font-size:14px;margin:3px 0;text-align:left}
 .img-pending{border:2px dashed #aaa;color:#888;border-radius:8px;padding:34px 8px;margin:10px 0;font-weight:700}
 .cmp-row{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;margin:10px 0}
@@ -418,4 +418,14 @@ to {
 .pl-line i u{font-style:italic;text-decoration:underline}
 .mode-btn svg{vertical-align:middle}
 .mode-btn{color:#888}
-.mode-btn.mode-on{color:#12D11E}
+.mode-btn.mode-on{color:#0A7A12}
+
+/* Review v6 */
+.mindmap-node{padding:20px 16px 16px}
+.plant-card{width:100%;background:#fff;border-radius:16px;margin:0 0 14px;padding:0 0 14px;overflow:hidden;border:2px solid #E6E2D8;text-align:left;direction:ltr}
+.plant-card .rev-img{display:block;width:calc(100% - 24px);height:auto;margin:12px 12px 0;border-radius:10px}
+.plant-name{font-size:20px;font-weight:800;color:#1B5E20;margin:12px 16px 4px;text-align:center}
+.plant-origin{font-size:13px;font-weight:400;color:#6b6b6b;line-height:1.5;margin:0 16px;text-align:center}
+.plant-origin i{font-weight:700;color:#444}
+.branch-grid{gap:0}
+.cmp-fig figcaption{color:#1B5E20}

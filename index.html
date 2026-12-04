@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="en" dir="ltr">
 
 <head>
     <meta charset="UTF-8">
@@ -11,7 +11,7 @@
     <script src="revisionData.js?v=4"></script>
     <script src="questionsBank.js?v=4"></script>
 
-   <link rel="stylesheet" href="style.css?v=5">
+   <link rel="stylesheet" href="style.css?v=6">
 </head>
 
 <body>
@@ -19,28 +19,28 @@
     <div id="app-container">
 
         <div id="home-screen" class="screen active">
-            <h1 style="color:#4CAF50; font-size: 36px; margin-bottom: 40px; text-align: center;">Pharmacognosy<br>Morphology 2</h1>
-            <button class="btn-main" onclick="openRevision()">المراجعة</button>
-            <button class="btn-main" onclick="openCompare()">المقارنات</button>
-            <button class="btn-main" onclick="initQuiz('part1')">أسئلة: اسم النبات من الصورة</button>
-            <button class="btn-main" onclick="initQuiz('part2')">أسئلة: الأوريجن كامل</button>
+            <h1 style="color:#2E7D32; font-size: 36px; margin-bottom: 40px; text-align: center;">Pharmacognosy<br>Morphology 2</h1>
+            <button class="btn-main" onclick="openRevision()">Review</button>
+            <button class="btn-main" onclick="openCompare()">Compare</button>
+            <button class="btn-main" onclick="initQuiz('part1')">Questions: Name from image</button>
+            <button class="btn-main" onclick="initQuiz('part2')">Questions: Full origin</button>
         </div>
 
         <div id="section-select-screen" class="screen">
             <div class="rev-header">
-                <h2 style="margin:0; color:#4CAF50; font-size: 26px;">اختر نوع الأسئلة</h2>
+                <h2 style="margin:0; color:#2E7D32; font-size: 26px;">Choose questions</h2>
                 <span class="close-btn" onclick="goHome()">✕</span>
             </div>
             
-            <button class="btn-sec" onclick="initQuiz('part1')">القسم الأول: التعرف على النبات من الصورة</button>
-            <button class="btn-sec" onclick="initQuiz('part2')">القسم الثاني: الاسم بالكامل (Origins)</button>
+            <button class="btn-sec" onclick="initQuiz('part1')">Part 1: Identify the plant from the image</button>
+            <button class="btn-sec" onclick="initQuiz('part2')">Part 2: Full origin</button>
             
-            <button class="btn-sec all" onclick="initQuiz('all')">امتحان شامل (القسمين معاً)</button>
+            <button class="btn-sec all" onclick="initQuiz('all')">All questions (both parts)</button>
         </div>
 
         <div id="revision-screen" class="screen">
             <div class="rev-header">
-                <h2 style="margin:0; color:#4CAF50; font-size: 26px;">المراجعة</h2>
+                <h2 style="margin:0; color:#2E7D32; font-size: 26px;">Review</h2>
                 <span class="close-btn" onclick="goHome()">✕</span>
             </div>
             <div class="rev-tabs">
@@ -52,7 +52,7 @@
 
         <div id="compare-screen" class="screen">
             <div class="rev-header">
-                <h2 style="margin:0; color:#4CAF50; font-size: 26px;">المقارنات</h2>
+                <h2 style="margin:0; color:#2E7D32; font-size: 26px;">Compare</h2>
                 <span class="close-btn" onclick="goHome()">✕</span>
             </div>
             <div class="mindmap-board" id="compare-container"></div>
@@ -62,36 +62,36 @@
             <div class="quiz-header">
                 <span class="close-btn" onclick="goHome()">✕</span>
                 <div class="progress-bar-bg">
-                    <div id="bar" class="progress-bar-fill" style="background-color: #4CAF50;"></div>
+                    <div id="bar" class="progress-bar-fill" ></div>
                 </div>
                 <div id="counter" style="font-weight: 800; min-width: 60px; font-size: 18px; direction: ltr; text-align: center;">0/0</div>
                 <span id="study-mode-toggle" class="close-btn mode-btn mode-on" onclick="toggleStudyMode()" title="Hide / show options"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.94 17.94A10.9 10.9 0 0 1 12 19C5 19 1 12 1 12a18.5 18.5 0 0 1 5.06-5.94M9.9 4.24A9.1 9.1 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19M14.12 14.12A3 3 0 1 1 9.88 9.88"/><line x1="1" y1="1" x2="23" y2="23"/></svg></span>
             </div>
 
-            <div id="round-info">الجولة (1)</div>
+            <div id="round-info">Round 1</div>
             <div class="question-box"><div id="q-txt" style="text-align: left; direction: ltr;">...</div></div>
             <div class="options-container" id="opt-box" style="direction: ltr; text-align: left;"></div>
 
             <div id="essay-curtain" class="curtain-container" style="display:none; direction: ltr; text-align: left;">
-                <div id="curtain-sheet" class="curtain-cover" onclick="revealCurtain()">اضغط لإظهار الإجابة (Tap to reveal answer)</div>
+                <div id="curtain-sheet" class="curtain-cover" onclick="revealCurtain()">Tap to reveal the answer</div>
                 <div id="curtain-content" class="curtain-revealed-data">
-                    <div class="answer-chip">الإجابة الصحيحة</div>
+                    <div class="answer-chip">Correct answer</div>
                     <h3 id="essay-ans-text">...</h3>
                     <div id="essay-expl-text" class="essay-explanation"></div>
                 </div>
             </div>
 
             <div class="footer">
-                <button id="prev-btn" class="nav-btn prev" onclick="goPrev()">السابق</button>
-                <button id="next-btn" class="nav-btn next" onclick="goNext()">التالي</button>
+                <button id="prev-btn" class="nav-btn prev" onclick="goPrev()">Previous</button>
+                <button id="next-btn" class="nav-btn next" onclick="goNext()">Next</button>
             </div>
         </div>
 
         <div id="win-overlay" class="overlay">
             <div class="dialog">
-                <h1 style="color: var(--btn-green); font-size: 45px; margin: 0 0 15px 0;">بطل! 🎉</h1>
-                <p style="font-size: 22px; font-weight: 800; color: #333; margin-bottom: 30px;">لقد أنهيت جميع الأسئلة بنجاح تام.</p>
-                <button class="btn-main" style="width: 100%; box-shadow: 0 6px 0 var(--btn-green-dark);" onclick="location.reload()">العودة للرئيسية</button>
+                <h1 style="color: var(--btn-green); font-size: 45px; margin: 0 0 15px 0;">Well done! 🎉</h1>
+                <p style="font-size: 22px; font-weight: 800; color: #333; margin-bottom: 30px;">You finished all the questions.</p>
+                <button class="btn-main" style="width: 100%; box-shadow: 0 6px 0 var(--btn-green-dark);" onclick="location.reload()">Back to home</button>
             </div>
         </div>
 
@@ -101,7 +101,7 @@
         let currentRoundQuestions = [];
         let currentIndex = 0;
         let currentRound = 1;
-        let isEssayMode = true; // وضع إخفاء الإجابات (الستارة)
+        let isEssayMode = true; 
 
         window.onload = () => { 
             if(typeof plantsData !== 'undefined') {
@@ -120,12 +120,9 @@
         }
         function plantCard(p) {
             const pic = p.imgs.length
-                ? p.imgs.map(i => `<img src="images/orig/${i}.jpg" class="plant-img" loading="lazy">`).join('')
+                ? p.imgs.map(i => `<img src="images/orig/${i}.jpg" class="rev-img" loading="lazy">`).join('')
                 : `<div class="img-pending">Photo pending</div>`;
-            return `<div class="branch origin" style="text-align:center;">
-                <div class="node-title" style="color:#2E7D32; font-size: 20px;">${p.name}</div>
-                <div class="node-content" style="direction: ltr;">${pic}
-                <div class="pl-line">${p.origin}</div></div></div>`;
+            return `<div class="plant-card">${pic}<div class="plant-name">${p.name}</div><div class="plant-origin">${p.origin}</div></div>`;
         }
         function renderRevision() {
             const container = document.getElementById('mindmap-container');
@@ -138,7 +135,7 @@
                 if (revMode === 'type') keys.sort((a,b) => typeOrder.indexOf(a) - typeOrder.indexOf(b));
                 else keys.sort((a,b) => a.localeCompare(b));
                 keys.forEach(k => {
-                    html += `<div class="mindmap-node"><div class="mindmap-title" style="background-color:#4CAF50;">${k}</div>
+                    html += `<div class="mindmap-node"><div class="mindmap-title" >${k}</div>
                         <div class="branch-grid">${groups[k].map(plantCard).join('')}</div></div>`;
                 });
             }
@@ -149,9 +146,9 @@
             const c = document.getElementById('compare-container');
             const box = (x) => x.imgs ? '' : `<figure class="cmp-fig">${
                 x.k ? `<img src="images/orig/${x.k}.jpg" class="cmp-img" loading="lazy" onerror="this.outerHTML='<div class=img-pending>Photo pending</div>'">` : ''}<figcaption>${x.n}</figcaption></figure>`;
-            c.innerHTML = compareData.map(d => `<div class="mindmap-node"><div class="mindmap-title" style="background-color:#4CAF50;">${d.title}</div>
+            c.innerHTML = compareData.map(d => `<div class="mindmap-node"><div class="mindmap-title" >${d.title}</div>
                 <div class="cmp-row vs-row">${box(d.a)}<div class="vs-circle">VS</div>${box(d.b)}</div>
-                <ul class="cmp-list" style="direction:rtl;text-align:right;">${d.lines.map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
+                <ul class="cmp-list" dir="rtl" style="direction:rtl;text-align:right;">${d.lines.map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
             document.querySelectorAll('.screen').forEach(s => s.classList.remove('active'));
             document.getElementById('compare-screen').classList.add('active');
         }
@@ -173,7 +170,7 @@
 
         function initQuiz(sectionId) {
             if(typeof questionsBank === 'undefined') {
-                alert("لم يتم العثور على ملف questionsBank.js");
+                alert("questionsBank.js not found");
                 return;
             }
 
@@ -185,7 +182,7 @@
             }
 
             if (filteredQuestions.length === 0) {
-                alert("عذراً، لا توجد أسئلة لهذا القسم حالياً!");
+                alert("No questions for this section yet.");
                 return;
             }
 
@@ -218,13 +215,13 @@
             let currentNum = currentIndex + 1;
             document.getElementById('counter').innerText = `${currentNum} / ${total}`;
             document.getElementById('bar').style.width = `${(currentNum / total) * 100}%`;
-            document.getElementById('round-info').innerText = `الجولة (${currentRound})`;
+            document.getElementById('round-info').innerText = `Round ${currentRound}`;
         }
 
         function loadQuestion() {
             updateProgressUI();
             const qData = currentRoundQuestions[currentIndex];
-            document.getElementById('q-txt').innerHTML = `<span style="color:#4CAF50; font-weight:bold;">Q${currentIndex + 1}:</span> ${qData.q}`;
+            document.getElementById('q-txt').innerHTML = `<span style="color:#0A7A12; font-weight:bold;">Q${currentIndex + 1}:</span> ${qData.q}`;
 
             const box = document.getElementById('opt-box');
             const curtainBox = document.getElementById('essay-curtain');
@@ -239,7 +236,7 @@
                 document.getElementById('prev-btn').disabled = (currentIndex === 0);
                 const nb = document.getElementById('next-btn');
                 nb.disabled = false;
-                nb.innerText = (currentIndex === currentRoundQuestions.length - 1) ? "إنهاء" : "التالي";
+                nb.innerText = (currentIndex === currentRoundQuestions.length - 1) ? "Finish" : "Next";
                 return;
             }
             box.style.display = '';
@@ -268,7 +265,7 @@
             document.getElementById('prev-btn').disabled = (currentIndex === 0);
             const nextBtn = document.getElementById('next-btn');
             nextBtn.disabled = (qData.userAnswerIndex === null);
-            nextBtn.innerText = (currentIndex === currentRoundQuestions.length - 1 && qData.userAnswerIndex !== null) ? "إنهاء الجولة" : "التالي";
+            nextBtn.innerText = (currentIndex === currentRoundQuestions.length - 1 && qData.userAnswerIndex !== null) ? "Finish round" : "Next";
         }
 
         function toggleStudyMode() {
@@ -307,7 +304,7 @@
             const nextBtn = document.getElementById('next-btn');
             nextBtn.disabled = false;
             if (currentIndex === currentRoundQuestions.length - 1) {
-                nextBtn.innerText = "إنهاء الجولة";
+                nextBtn.innerText = "Finish round";
             }
         }
 
