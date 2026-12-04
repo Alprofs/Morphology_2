@@ -5,13 +5,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
     <title>Pharmacognosy Morphology 2</title>
-    <link href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700;800&family=Fredoka:wght@500;600;700&family=Poppins:wght@500;700;800;900&display=swap" rel="stylesheet">
     <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
     
     <script src="revisionData.js?v=5"></script>
     <script src="questionsBank.js?v=5"></script>
 
-   <link rel="stylesheet" href="style.css?v=7">
+   <link rel="stylesheet" href="style.css?v=8">
 </head>
 
 <body>
@@ -19,17 +19,19 @@
     <div id="app-container">
 
         <div id="home-screen" class="screen active">
-            <h1 style="color:#2E7D32; font-size: 36px; margin-bottom: 40px; text-align: center;">Pharmacognosy<br>Morphology 2</h1>
-            <button class="btn-main" onclick="openRevision()">Review</button>
-            <button class="btn-main" onclick="openCompare()">Compare</button>
-            <button class="btn-main" onclick="initQuiz('part1')">Questions: Name from image</button>
-            <button class="btn-main" onclick="initQuiz('part2')">Questions: Full origin</button>
+            <div class="top-nav-bar"><div class="sheet-pill">Pharmacognosy</div><h1 class="brand-title">Morphology 2</h1><div class="brand-subtitle">Revision &amp; Questions</div></div>
+            <div class="modes-grid">
+            <button class="duo-card" onclick="openRevision()"><div class="card-icon-bubble ic-green"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5zM4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg></div><div class="card-content"><h2>Review</h2><p>All drugs with photos and origin</p></div><div class="card-arrow">&rsaquo;</div></button>
+            <button class="duo-card" onclick="openCompare()"><div class="card-icon-bubble ic-red"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3h5v5M4 20 21 3M21 16v5h-5M15 15l6 6M4 4l5 5"/></svg></div><div class="card-content"><h2>Compare</h2><p>Side by side comparisons</p></div><div class="card-arrow">&rsaquo;</div></button>
+            <button class="duo-card" onclick="initQuiz('part1')"><div class="card-icon-bubble ic-blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="9" r="1.5"/><path d="m21 15-5-5L5 21"/></svg></div><div class="card-content"><h2>Questions: Name</h2><p>Name the plant from the image</p></div><div class="card-arrow">&rsaquo;</div></button>
+            <button class="duo-card" onclick="initQuiz('part2')"><div class="card-icon-bubble ic-yellow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 .9-1 1.7M12 17h.01"/></svg></div><div class="card-content"><h2>Questions: Origin</h2><p>Pick the full origin</p></div><div class="card-arrow">&rsaquo;</div></button>
+            </div>
         </div>
 
         <div id="section-select-screen" class="screen">
             <div class="rev-header">
-                <h2 style="margin:0; color:#2E7D32; font-size: 26px;">Choose questions</h2>
-                <span class="close-btn" onclick="goHome()">✕</span>
+                <h2>Choose questions</h2>
+                <span class="close-btn" onclick="goHome()">&#10005;</span>
             </div>
             
             <button class="btn-sec" onclick="initQuiz('part1')">Part 1: Identify the plant from the image</button>
@@ -40,8 +42,8 @@
 
         <div id="revision-screen" class="screen">
             <div class="rev-header">
-                <h2 style="margin:0; color:#2E7D32; font-size: 26px;">Review</h2>
-                <span class="close-btn" onclick="goHome()">✕</span>
+                <h2>Review</h2>
+                <span class="close-btn" onclick="goHome()">&#10005;</span>
             </div>
             <div class="rev-tabs">
                 <button id="tab-family" class="rev-tab on" onclick="setRevMode('family')">Family</button>
@@ -52,15 +54,15 @@
 
         <div id="compare-screen" class="screen">
             <div class="rev-header">
-                <h2 style="margin:0; color:#2E7D32; font-size: 26px;">Compare</h2>
-                <span class="close-btn" onclick="goHome()">✕</span>
+                <h2>Compare</h2>
+                <span class="close-btn" onclick="goHome()">&#10005;</span>
             </div>
             <div class="mindmap-board" id="compare-container"></div>
         </div>
 
         <div id="quiz-screen" class="screen">
             <div class="quiz-header">
-                <span class="close-btn" onclick="goHome()">✕</span>
+                <span class="close-btn" onclick="goHome()">&#10005;</span>
                 <div class="progress-bar-bg">
                     <div id="bar" class="progress-bar-fill" ></div>
                 </div>
@@ -89,9 +91,9 @@
 
         <div id="win-overlay" class="overlay">
             <div class="dialog">
-                <h1 style="color: var(--btn-green); font-size: 45px; margin: 0 0 15px 0;">Well done! 🎉</h1>
-                <p style="font-size: 22px; font-weight: 800; color: #333; margin-bottom: 30px;">You finished all the questions.</p>
-                <button class="btn-main" style="width: 100%; box-shadow: 0 6px 0 var(--btn-green-dark);" onclick="location.reload()">Back to home</button>
+                <h1>Well done! 🎉</h1>
+                <p>You finished all the questions.</p>
+                <button class="btn-main" onclick="location.reload()">Back to home</button>
             </div>
         </div>
 
@@ -221,7 +223,7 @@
         function loadQuestion() {
             updateProgressUI();
             const qData = currentRoundQuestions[currentIndex];
-            document.getElementById('q-txt').innerHTML = `<span style="color:#0A7A12; font-weight:bold;">Q${currentIndex + 1}:</span> ${qData.q}`;
+            document.getElementById('q-txt').innerHTML = `<span style="color:#1899D6; font-weight:800;">Q${currentIndex + 1}:</span> ${qData.q}`;
 
             const box = document.getElementById('opt-box');
             const curtainBox = document.getElementById('essay-curtain');
@@ -338,7 +340,7 @@
                 loadQuestion();
             } else {
                 document.getElementById('win-overlay').style.display = 'flex';
-                confetti({ particleCount: 300, spread: 100, origin: { y: 0.6 }, colors: ['#4CAF50', '#8BC34A', '#FFC107', '#E91E63'] });
+                confetti({ particleCount: 300, spread: 100, origin: { y: 0.6 }, colors: ['#58CC02', '#1CB0F6', '#FFC800', '#FF4B4B'] });
             }
         }
     </script>
