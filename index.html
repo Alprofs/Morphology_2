@@ -8,10 +8,10 @@
     <link href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700;800&display=swap" rel="stylesheet">
     <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
     
-    <script src="revisionData.js"></script>
-    <script src="questionsBank.js"></script>
+    <script src="revisionData.js?v=1"></script>
+    <script src="questionsBank.js?v=1"></script>
 
-   <link rel="stylesheet" href="style.css">
+   <link rel="stylesheet" href="style.css?v=2">
 </head>
 
 <body>
@@ -33,13 +33,20 @@
             <button class="btn-sec" onclick="initQuiz('part1')">القسم الأول: التعرف على النبات من الصورة</button>
             <button class="btn-sec" onclick="initQuiz('part2')">القسم الثاني: الاسم بالكامل (Origins)</button>
             
-            <button class="btn-sec all" onclick="initQuiz('all')">امتحان شامل (القسمين معاً)</button>
+            <button class="btn-sec" onclick="initQuiz('part3')">القسم الثالث: عائلة النبات</button>
+            
+            <button class="btn-sec all" onclick="initQuiz('all')">امتحان شامل (الأقسام كلها)</button>
         </div>
 
         <div id="revision-screen" class="screen">
             <div class="rev-header">
                 <h2 style="margin:0; color:#4CAF50; font-size: 26px;">المراجعة (Plants Origin)</h2>
                 <span class="close-btn" onclick="goHome()">✕</span>
+            </div>
+            <div class="rev-tabs">
+                <button id="tab-type" class="rev-tab on" onclick="setRevMode('type')">By type</button>
+                <button id="tab-family" class="rev-tab" onclick="setRevMode('family')">By family</button>
+                <button id="tab-compare" class="rev-tab" onclick="setRevMode('compare')">Compare</button>
             </div>
             <div class="mindmap-board" id="mindmap-container"></div>
         </div>
@@ -90,31 +97,54 @@
         let isEssayMode = false; // وضع إخفاء الإجابات (الستارة)
 
         window.onload = () => { 
-            if(typeof revisionData !== 'undefined') {
+            if(typeof plantsData !== 'undefined') {
                 renderRevision(); 
             } else {
-                console.error("لم يتم العثور على ملف revisionData.js");
+                console.error("revisionData.js not found");
             }
         };
 
+        let revMode = 'type';
+        function setRevMode(m) {
+            revMode = m;
+            ['type','family','compare'].forEach(x => document.getElementById('tab-'+x).classList.toggle('on', x===m));
+            renderRevision();
+        }
+        function plantCard(p) {
+            const pic = p.imgs.length
+                ? p.imgs.map(i => `<img src="images/orig/${i}.jpg" class="plant-img" loading="lazy">`).join('')
+                : `<div class="img-pending">Photo pending</div>`;
+            return `<div class="branch origin" style="text-align:center;">
+                <div class="node-title" style="color:#2E7D32; font-size: 20px;">${p.name}</div>
+                <div class="node-content" style="direction: ltr;">${pic}
+                <div class="pl-line"><b>Origin:</b> <i>${p.sci}</i></div>
+                <div class="pl-line"><b>Family:</b> ${p.family}</div>
+                <div class="pl-line"><b>Type:</b> ${p.type}</div>
+                <div class="pl-line"><b>Part:</b> ${p.part}</div></div></div>`;
+        }
         function renderRevision() {
             const container = document.getElementById('mindmap-container');
-            container.innerHTML = '';
-            revisionData.forEach(section => {
-                let branchesHTML = '';
-                section.branches.forEach(branch => {
-                    branchesHTML += `
-                        <div class="branch ${branch.colorClass}" style="text-align:center;">
-                            <div class="node-title" style="color:${branch.titleColor}; font-size: 20px;">${branch.title}</div>
-                            <div class="node-content" style="direction: ltr;">${branch.content}</div>
-                        </div>`;
+            let html = '';
+            if (revMode === 'compare') {
+                compareData.forEach(c => {
+                    const pics = c.imgs.map(i => `<img src="images/orig/${i}.jpg" class="cmp-img" loading="lazy">`).join('');
+                    html += `<div class="mindmap-node"><div class="mindmap-title" style="background-color:#4CAF50;">${c.title}</div>
+                        <div class="cmp-row">${pics}</div>
+                        <ul class="cmp-list" style="direction:ltr;text-align:left;">${c.points.map(x=>`<li>${x}</li>`).join('')}</ul>
+                        <div class="cmp-src" style="direction:ltr;">${c.src}</div></div>`;
                 });
-                container.innerHTML += `
-                    <div class="mindmap-node">
-                        <div class="mindmap-title" style="background-color:#4CAF50;">${section.sectionTitle}</div>
-                        <div class="branch-grid">${branchesHTML}</div>
-                    </div>`;
-            });
+            } else {
+                const groups = {};
+                plantsData.forEach(p => { const k = revMode === 'type' ? p.type : p.family; (groups[k] = groups[k] || []).push(p); });
+                let keys = Object.keys(groups);
+                if (revMode === 'type') keys.sort((a,b) => typeOrder.indexOf(a) - typeOrder.indexOf(b));
+                else keys.sort((a,b) => a.localeCompare(b));
+                keys.forEach(k => {
+                    html += `<div class="mindmap-node"><div class="mindmap-title" style="background-color:#4CAF50;">${k}</div>
+                        <div class="branch-grid">${groups[k].map(plantCard).join('')}</div></div>`;
+                });
+            }
+            container.innerHTML = html;
         }
 
         function goHome() {

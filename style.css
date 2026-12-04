@@ -392,3 +392,15 @@ to {
 .answer-chip { display: inline-block; padding: 4px 12px; background: var(--correct-bg); color: var(--correct-border); border-radius: 10px; font-size: 12px; font-weight: 800; margin-bottom: 8px; }
 .curtain-revealed-data h3 { font-size: 20px; font-weight: 900; margin: 0 0 10px; }
 .essay-explanation { font-size: 14px; font-weight: 600; color: #555; line-height: 1.5; }
+
+/* Morphology revision extras */
+.rev-tabs{display:flex;gap:8px;margin:10px 0;direction:ltr}
+.rev-tab{flex:1;padding:10px;border:2px solid #4CAF50;background:#fff;color:#4CAF50;border-radius:12px;font-weight:800;font-size:15px;font-family:inherit}
+.rev-tab.on{background:#4CAF50;color:#fff}
+.pl-line{font-size:14px;margin:3px 0;text-align:left}
+.img-pending{border:2px dashed #aaa;color:#888;border-radius:8px;padding:34px 8px;margin:10px 0;font-weight:700}
+.cmp-row{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;margin:10px 0}
+.cmp-img{width:calc(50% - 6px);max-height:190px;object-fit:cover;border-radius:8px}
+.cmp-list{padding:0 22px 0 22px;font-size:15px;line-height:1.5}
+.cmp-src{font-size:11px;color:#888;padding:6px 14px 10px}
+.mindmap-board{padding-top:28px}
