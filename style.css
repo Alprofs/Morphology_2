@@ -84,3 +84,8 @@ body{margin:0;background:var(--bg);color:var(--text);height:100vh;width:100vw;ov
 .dialog p{font-size:14px;font-weight:600;color:var(--muted);margin:0 0 24px}
 .btn-main{width:100%;padding:14px 20px;border-radius:18px;border:none;background:var(--g);color:#fff;font-size:16px;font-weight:800;border-bottom:5px solid var(--gd);cursor:pointer}
 @keyframes pop{from{opacity:0;transform:scale(.92)}to{opacity:1;transform:scale(1)}}
+
+#mindmap-container .mindmap-node{border-color:var(--c);border-bottom-color:var(--cd)}
+#mindmap-container .mindmap-title{color:var(--cd);background:var(--cl);border-color:var(--c)}
+#mindmap-container .plant-card{border-color:var(--cl);background:#fff}
+#mindmap-container .plant-name{color:var(--cd)}

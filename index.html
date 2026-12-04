@@ -11,7 +11,7 @@
     <script src="revisionData.js?v=5"></script>
     <script src="questionsBank.js?v=5"></script>
 
-   <link rel="stylesheet" href="style.css?v=8">
+   <link rel="stylesheet" href="style.css?v=9">
 </head>
 
 <body>
@@ -136,8 +136,10 @@
                 let keys = Object.keys(groups);
                 if (revMode === 'type') keys.sort((a,b) => typeOrder.indexOf(a) - typeOrder.indexOf(b));
                 else keys.sort((a,b) => a.localeCompare(b));
-                keys.forEach(k => {
-                    html += `<div class="mindmap-node"><div class="mindmap-title" >${k}</div>
+                const PAL = [['#58CC02','#46A302','#E6F9D5'],['#1CB0F6','#1899D6','#E5F6FD'],['#FF9600','#CC7700','#FFF0D9'],['#CE82FF','#A560D6','#F4E5FF'],['#FF4B4B','#EA2B2B','#FFE3E3'],['#00CDA1','#00A383','#D6F8F0'],['#FF86D0','#D6529F','#FFE6F5'],['#FFC800','#C79A00','#FFF4CC']];
+                keys.forEach((k, ix) => {
+                    const c = PAL[ix % PAL.length];
+                    html += `<div class="mindmap-node" style="--c:${c[0]};--cd:${c[1]};--cl:${c[2]}"><div class="mindmap-title" >${k}</div>
                         <div class="branch-grid">${groups[k].map(plantCard).join('')}</div></div>`;
                 });
             }
