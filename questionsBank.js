@@ -482,7 +482,7 @@ const questionsBank = [
  },
  {
   "section": "part1",
-  "q": "Identify the sample:<br><img src='images/clean/senega.jpg' width='800' height='610' class='q-img' loading='lazy'>",
+  "q": "Identify the sample:<br><img src='images/clean/senega2.jpg' width='800' height='610' class='q-img' loading='lazy'>",
   "opts": [
    "Senega Root",
    "Liquorice Root",
@@ -494,7 +494,7 @@ const questionsBank = [
  },
  {
   "section": "part2",
-  "q": "Origin of this sample:<br><img src='images/clean/senega.jpg' width='800' height='610' class='q-img' loading='lazy'>",
+  "q": "Origin of this sample:<br><img src='images/clean/senega2.jpg' width='800' height='610' class='q-img' loading='lazy'>",
   "opts": [
    "Dried root and root stock of <i><u>Polygala senega</u></i> Fam: Polygalaceae",
    "Dried transversely sliced roots of <i><u>Jateorhiza palmata</u></i> Fam: Menispermaceae",
