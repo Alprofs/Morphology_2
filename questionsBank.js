@@ -146,9 +146,9 @@ const questionsBank = [
  },
  {
   "section": "part1",
-  "q": "Identify the sample:<br><img src='images/clean/thyme.jpg' class='q-img' loading='lazy'>",
+  "q": "Identify the sample:<br><img src='images/clean/mentha.jpg' class='q-img' loading='lazy'>",
   "opts": [
-   "Thyme herb",
+   "Mentha Herb-Peppermint",
    "Hyoscyamus herb",
    "Lemon grass",
    "Vinca Herb"
@@ -158,9 +158,9 @@ const questionsBank = [
  },
  {
   "section": "part2",
-  "q": "Origin of this sample:<br><img src='images/clean/thyme.jpg' class='q-img' loading='lazy'>",
+  "q": "Origin of this sample:<br><img src='images/clean/mentha.jpg' class='q-img' loading='lazy'>",
   "opts": [
-   "Dried aerial parts of <i><u>Thymus vulgaris</u></i> Fam. Labiateae",
+   "It’s the dried over ground (aerial) parts of <i><u>Mentha piperita</u></i> (Linn.) Family : Labiatae.",
    "Dried aerial parts of <i><u>Hyoscyamus muticus</u></i> Fam. Solanaceae",
    "It’s the dried whole plant of <i><u>Catharanthus roseus</u></i> Family : Apocyanaceae",
    "Dried aerial parts of <i><u>Ruta graveolens</u></i> Fam. Rutaceae"
@@ -170,12 +170,36 @@ const questionsBank = [
  },
  {
   "section": "part1",
+  "q": "Identify the sample:<br><img src='images/clean/thyme.jpg' class='q-img' loading='lazy'>",
+  "opts": [
+   "Thyme herb",
+   "Vinca Herb",
+   "Datura herb",
+   "Ruta herb"
+  ],
+  "correct": 0,
+  "hint": ""
+ },
+ {
+  "section": "part2",
+  "q": "Origin of this sample:<br><img src='images/clean/thyme.jpg' class='q-img' loading='lazy'>",
+  "opts": [
+   "Dried aerial parts of <i><u>Thymus vulgaris</u></i> Fam. Labiateae",
+   "It is the whole plant of <i><u>Cymbopogon citratus</u></i> Family: Gramineae (Poaceae)",
+   "Dried aerial parts of <i><u>Hyoscyamus muticus</u></i> Fam. Solanaceae",
+   "Dried aerial parts of <i><u>Datura stramonium</u></i> Fam. Solanaceae"
+  ],
+  "correct": 0,
+  "hint": ""
+ },
+ {
+  "section": "part1",
   "q": "Identify the sample:<br><img src='images/clean/datura.jpg' class='q-img' loading='lazy'>",
   "opts": [
    "Datura herb",
+   "Mentha Herb-Peppermint",
    "Vinca Herb",
-   "Thyme herb",
-   "Ruta herb"
+   "Hyoscyamus herb"
   ],
   "correct": 0,
   "hint": ""
@@ -185,9 +209,9 @@ const questionsBank = [
   "q": "Origin of this sample:<br><img src='images/clean/datura.jpg' class='q-img' loading='lazy'>",
   "opts": [
    "Dried aerial parts of <i><u>Datura stramonium</u></i> Fam. Solanaceae",
-   "It is the whole plant of <i><u>Cymbopogon citratus</u></i> Family: Gramineae (Poaceae)",
+   "Dried aerial parts of <i><u>Thymus vulgaris</u></i> Fam. Labiateae",
    "Dried aerial parts of <i><u>Hyoscyamus muticus</u></i> Fam. Solanaceae",
-   "Dried aerial parts of <i><u>Thymus vulgaris</u></i> Fam. Labiateae"
+   "It’s the dried whole plant of <i><u>Catharanthus roseus</u></i> Family : Apocyanaceae"
   ],
   "correct": 0,
   "hint": ""
@@ -197,9 +221,9 @@ const questionsBank = [
   "q": "Identify the sample:<br><img src='images/clean/hyoscyamus.jpg' class='q-img' loading='lazy'>",
   "opts": [
    "Hyoscyamus herb",
-   "Mentha Herb-Peppermint",
-   "Vinca Herb",
-   "Datura herb"
+   "Thyme herb",
+   "Ruta herb",
+   "Lemon grass"
   ],
   "correct": 0,
   "hint": ""
@@ -209,7 +233,7 @@ const questionsBank = [
   "q": "Origin of this sample:<br><img src='images/clean/hyoscyamus.jpg' class='q-img' loading='lazy'>",
   "opts": [
    "Dried aerial parts of <i><u>Hyoscyamus muticus</u></i> Fam. Solanaceae",
-   "Dried aerial parts of <i><u>Thymus vulgaris</u></i> Fam. Labiateae",
+   "Dried aerial parts of <i><u>Ruta graveolens</u></i> Fam. Rutaceae",
    "Dried aerial parts of <i><u>Datura stramonium</u></i> Fam. Solanaceae",
    "It’s the dried whole plant of <i><u>Catharanthus roseus</u></i> Family : Apocyanaceae"
   ],
@@ -221,30 +245,6 @@ const questionsBank = [
   "q": "Identify the sample:<br><img src='images/clean/vinca2.jpg' class='q-img' loading='lazy'>",
   "opts": [
    "Vinca Herb",
-   "Thyme herb",
-   "Ruta herb",
-   "Lemon grass"
-  ],
-  "correct": 0,
-  "hint": ""
- },
- {
-  "section": "part2",
-  "q": "Origin of this sample:<br><img src='images/clean/vinca2.jpg' class='q-img' loading='lazy'>",
-  "opts": [
-   "It’s the dried whole plant of <i><u>Catharanthus roseus</u></i> Family : Apocyanaceae",
-   "Dried aerial parts of <i><u>Ruta graveolens</u></i> Fam. Rutaceae",
-   "Dried aerial parts of <i><u>Datura stramonium</u></i> Fam. Solanaceae",
-   "Dried aerial parts of <i><u>Hyoscyamus muticus</u></i> Fam. Solanaceae"
-  ],
-  "correct": 0,
-  "hint": ""
- },
- {
-  "section": "part1",
-  "q": "Identify the sample:<br><img src='images/clean/vinica.jpg' class='q-img' loading='lazy'>",
-  "opts": [
-   "Vinca Herb",
    "Lemon grass",
    "Ruta herb",
    "Datura herb"
@@ -254,7 +254,7 @@ const questionsBank = [
  },
  {
   "section": "part2",
-  "q": "Origin of this sample:<br><img src='images/clean/vinica.jpg' class='q-img' loading='lazy'>",
+  "q": "Origin of this sample:<br><img src='images/clean/vinca2.jpg' class='q-img' loading='lazy'>",
   "opts": [
    "It’s the dried whole plant of <i><u>Catharanthus roseus</u></i> Family : Apocyanaceae",
    "Dried aerial parts of <i><u>Datura stramonium</u></i> Fam. Solanaceae",
@@ -266,12 +266,36 @@ const questionsBank = [
  },
  {
   "section": "part1",
+  "q": "Identify the sample:<br><img src='images/clean/vinica.jpg' class='q-img' loading='lazy'>",
+  "opts": [
+   "Vinca Herb",
+   "Hyoscyamus herb",
+   "Ruta herb",
+   "Lemon grass"
+  ],
+  "correct": 0,
+  "hint": ""
+ },
+ {
+  "section": "part2",
+  "q": "Origin of this sample:<br><img src='images/clean/vinica.jpg' class='q-img' loading='lazy'>",
+  "opts": [
+   "It’s the dried whole plant of <i><u>Catharanthus roseus</u></i> Family : Apocyanaceae",
+   "It is the whole plant of <i><u>Cymbopogon citratus</u></i> Family: Gramineae (Poaceae)",
+   "Dried aerial parts of <i><u>Hyoscyamus muticus</u></i> Fam. Solanaceae",
+   "Dried aerial parts of <i><u>Datura stramonium</u></i> Fam. Solanaceae"
+  ],
+  "correct": 0,
+  "hint": ""
+ },
+ {
+  "section": "part1",
   "q": "Identify the sample:<br><img src='images/clean/lemongrass.jpg' class='q-img' loading='lazy'>",
   "opts": [
    "Lemon grass",
-   "Hyoscyamus herb",
-   "Ruta herb",
-   "Vinca Herb"
+   "Datura herb",
+   "Thyme herb",
+   "Hyoscyamus herb"
   ],
   "correct": 0,
   "hint": ""
@@ -282,8 +306,8 @@ const questionsBank = [
   "opts": [
    "It is the whole plant of <i><u>Cymbopogon citratus</u></i> Family: Gramineae (Poaceae)",
    "It’s the dried whole plant of <i><u>Catharanthus roseus</u></i> Family : Apocyanaceae",
-   "Dried aerial parts of <i><u>Hyoscyamus muticus</u></i> Fam. Solanaceae",
-   "Dried aerial parts of <i><u>Datura stramonium</u></i> Fam. Solanaceae"
+   "Dried aerial parts of <i><u>Thymus vulgaris</u></i> Fam. Labiateae",
+   "It’s the dried over ground (aerial) parts of <i><u>Mentha piperita</u></i> (Linn.) Family : Labiatae."
   ],
   "correct": 0,
   "hint": ""
@@ -294,8 +318,8 @@ const questionsBank = [
   "opts": [
    "Ruta herb",
    "Datura herb",
-   "Thyme herb",
-   "Hyoscyamus herb"
+   "Hyoscyamus herb",
+   "Mentha Herb-Peppermint"
   ],
   "correct": 0,
   "hint": ""
@@ -307,7 +331,31 @@ const questionsBank = [
    "Dried aerial parts of <i><u>Ruta graveolens</u></i> Fam. Rutaceae",
    "It’s the dried whole plant of <i><u>Catharanthus roseus</u></i> Family : Apocyanaceae",
    "Dried aerial parts of <i><u>Thymus vulgaris</u></i> Fam. Labiateae",
-   "It’s the dried over ground (aerial) parts of <i><u>Mentha piperita</u></i> (Linn.) Family : Labiatae."
+   "It is the whole plant of <i><u>Cymbopogon citratus</u></i> Family: Gramineae (Poaceae)"
+  ],
+  "correct": 0,
+  "hint": ""
+ },
+ {
+  "section": "part1",
+  "q": "Identify the sample:<br><img src='images/clean/ginger.jpg' class='q-img' loading='lazy'>",
+  "opts": [
+   "Ginger Rhizome",
+   "Galangal Rhizome",
+   "Rhubarb rhizome",
+   "Curcuma Rhizome"
+  ],
+  "correct": 0,
+  "hint": ""
+ },
+ {
+  "section": "part2",
+  "q": "Origin of this sample:<br><img src='images/clean/ginger.jpg' class='q-img' loading='lazy'>",
+  "opts": [
+   "It is the dried scraped or unscraped rhizome of <i><u>Zingiber officinale</u></i> Family: Zingiberaceae",
+   "Dried Rhizome of <i><u>Alpinia galanga</u></i> Family: (Zingiberaceae)",
+   "It consists of the prepared rhizomes of <i><u>Curcuma longa</u></i> (Long turmeric), or <i><u>Curcuma domestica</u></i> (Round turmeric). Family: Zingiberaceae.",
+   "Dried peeled rhizome of <i><u>Rheum palmatum</u></i> , <i><u>Rheum officinale</u></i> or other species of <i><u>Rheum</u></i> species except <i><u>Rheum raponticum</u></i> Family: Polygonaceae"
   ],
   "correct": 0,
   "hint": ""
@@ -317,9 +365,9 @@ const questionsBank = [
   "q": "Identify the sample:<br><img src='images/clean/rhubarb.jpg' class='q-img' loading='lazy'>",
   "opts": [
    "Rhubarb rhizome",
+   "Galangal Rhizome",
    "Curcuma Rhizome",
-   "Ginger Rhizome",
-   "Galangal Rhizome"
+   "Ginger Rhizome"
   ],
   "correct": 0,
   "hint": ""
@@ -329,9 +377,9 @@ const questionsBank = [
   "q": "Origin of this sample:<br><img src='images/clean/rhubarb.jpg' class='q-img' loading='lazy'>",
   "opts": [
    "Dried peeled rhizome of <i><u>Rheum palmatum</u></i> , <i><u>Rheum officinale</u></i> or other species of <i><u>Rheum</u></i> species except <i><u>Rheum raponticum</u></i> Family: Polygonaceae",
+   "It is the dried scraped or unscraped rhizome of <i><u>Zingiber officinale</u></i> Family: Zingiberaceae",
    "Dried Rhizome of <i><u>Alpinia galanga</u></i> Family: (Zingiberaceae)",
-   "It consists of the prepared rhizomes of <i><u>Curcuma longa</u></i> (Long turmeric), or <i><u>Curcuma domestica</u></i> (Round turmeric). Family: Zingiberaceae.",
-   "It is the dried scraped or unscraped rhizome of <i><u>Zingiber officinale</u></i> Family: Zingiberaceae"
+   "It consists of the prepared rhizomes of <i><u>Curcuma longa</u></i> (Long turmeric), or <i><u>Curcuma domestica</u></i> (Round turmeric). Family: Zingiberaceae."
   ],
   "correct": 0,
   "hint": ""
@@ -342,8 +390,8 @@ const questionsBank = [
   "opts": [
    "Curcuma Rhizome",
    "Galangal Rhizome",
-   "Rhubarb rhizome",
-   "Ginger Rhizome"
+   "Ginger Rhizome",
+   "Rhubarb rhizome"
   ],
   "correct": 0,
   "hint": ""
@@ -362,11 +410,11 @@ const questionsBank = [
  },
  {
   "section": "part1",
-  "q": "Identify the sample:<br><img src='images/clean/galangal.jpg' class='q-img' loading='lazy'>",
+  "q": "Identify the sample:<br><img src='images/clean/galengal.jpg' class='q-img' loading='lazy'>",
   "opts": [
    "Galangal Rhizome",
-   "Curcuma Rhizome",
    "Rhubarb rhizome",
+   "Curcuma Rhizome",
    "Ginger Rhizome"
   ],
   "correct": 0,
@@ -374,11 +422,11 @@ const questionsBank = [
  },
  {
   "section": "part2",
-  "q": "Origin of this sample:<br><img src='images/clean/galangal.jpg' class='q-img' loading='lazy'>",
+  "q": "Origin of this sample:<br><img src='images/clean/galengal.jpg' class='q-img' loading='lazy'>",
   "opts": [
    "Dried Rhizome of <i><u>Alpinia galanga</u></i> Family: (Zingiberaceae)",
-   "It is the dried scraped or unscraped rhizome of <i><u>Zingiber officinale</u></i> Family: Zingiberaceae",
    "It consists of the prepared rhizomes of <i><u>Curcuma longa</u></i> (Long turmeric), or <i><u>Curcuma domestica</u></i> (Round turmeric). Family: Zingiberaceae.",
+   "It is the dried scraped or unscraped rhizome of <i><u>Zingiber officinale</u></i> Family: Zingiberaceae",
    "Dried peeled rhizome of <i><u>Rheum palmatum</u></i> , <i><u>Rheum officinale</u></i> or other species of <i><u>Rheum</u></i> species except <i><u>Rheum raponticum</u></i> Family: Polygonaceae"
   ],
   "correct": 0,
@@ -389,9 +437,9 @@ const questionsBank = [
   "q": "Identify the sample:<br><img src='images/clean/liquorice.jpg' class='q-img' loading='lazy'>",
   "opts": [
    "Liquorice Root",
-   "Rauwolfia root",
+   "Calumba Root",
    "Senega Root",
-   "Calumba Root"
+   "Ginseng Root"
   ],
   "correct": 0,
   "hint": ""
@@ -401,8 +449,8 @@ const questionsBank = [
   "q": "Origin of this sample:<br><img src='images/clean/liquorice.jpg' class='q-img' loading='lazy'>",
   "opts": [
    "Liquorice consist of dried peeled or unpeeled root and stolon of <i><u>Glycyrrhiza glabra</u></i> Linn. Family: Leguminosae (Fabaceae)",
-   "Dried transversely sliced roots of <i><u>Jateorhiza palmata</u></i> Fam: Menispermaceae",
    "Dried roots of <i><u>Panax ginseng</u></i> (Asian) And <i><u>Panax quinquefolius</u></i> (American) Fam: Araliaceae",
+   "Dried transversely sliced roots of <i><u>Jateorhiza palmata</u></i> Fam: Menispermaceae",
    "Dried rhizomes and roots of the plant <i><u>Rauwolfi a serpentina</u></i> Benth. Family: Apocynaceae"
   ],
   "correct": 0,
@@ -413,9 +461,9 @@ const questionsBank = [
   "q": "Identify the sample:<br><img src='images/clean/calumba.jpg' class='q-img' loading='lazy'>",
   "opts": [
    "Calumba Root",
-   "Rauwolfia root",
    "Ginseng Root",
-   "Liquorice Root"
+   "Senega Root",
+   "Rauwolfia root"
   ],
   "correct": 0,
   "hint": ""
@@ -425,9 +473,9 @@ const questionsBank = [
   "q": "Origin of this sample:<br><img src='images/clean/calumba.jpg' class='q-img' loading='lazy'>",
   "opts": [
    "Dried transversely sliced roots of <i><u>Jateorhiza palmata</u></i> Fam: Menispermaceae",
+   "Dried rhizomes and roots of the plant <i><u>Rauwolfi a serpentina</u></i> Benth. Family: Apocynaceae",
    "Dried root and root stock of <i><u>Polygala senega</u></i> Fam: Polygalaceae",
-   "Liquorice consist of dried peeled or unpeeled root and stolon of <i><u>Glycyrrhiza glabra</u></i> Linn. Family: Leguminosae (Fabaceae)",
-   "Dried rhizomes and roots of the plant <i><u>Rauwolfi a serpentina</u></i> Benth. Family: Apocynaceae"
+   "Liquorice consist of dried peeled or unpeeled root and stolon of <i><u>Glycyrrhiza glabra</u></i> Linn. Family: Leguminosae (Fabaceae)"
   ],
   "correct": 0,
   "hint": ""
@@ -438,7 +486,7 @@ const questionsBank = [
   "opts": [
    "Senega Root",
    "Liquorice Root",
-   "Calumba Root",
+   "Rauwolfia root",
    "Ginseng Root"
   ],
   "correct": 0,
@@ -449,8 +497,8 @@ const questionsBank = [
   "q": "Origin of this sample:<br><img src='images/clean/senega.jpg' class='q-img' loading='lazy'>",
   "opts": [
    "Dried root and root stock of <i><u>Polygala senega</u></i> Fam: Polygalaceae",
+   "Dried transversely sliced roots of <i><u>Jateorhiza palmata</u></i> Fam: Menispermaceae",
    "Dried roots of <i><u>Panax ginseng</u></i> (Asian) And <i><u>Panax quinquefolius</u></i> (American) Fam: Araliaceae",
-   "Liquorice consist of dried peeled or unpeeled root and stolon of <i><u>Glycyrrhiza glabra</u></i> Linn. Family: Leguminosae (Fabaceae)",
    "Dried rhizomes and roots of the plant <i><u>Rauwolfi a serpentina</u></i> Benth. Family: Apocynaceae"
   ],
   "correct": 0,
@@ -462,7 +510,7 @@ const questionsBank = [
   "opts": [
    "Ginseng Root",
    "Senega Root",
-   "Calumba Root",
+   "Liquorice Root",
    "Rauwolfia root"
   ],
   "correct": 0,
@@ -473,9 +521,9 @@ const questionsBank = [
   "q": "Origin of this sample:<br><img src='images/clean/ginseng.jpg' class='q-img' loading='lazy'>",
   "opts": [
    "Dried roots of <i><u>Panax ginseng</u></i> (Asian) And <i><u>Panax quinquefolius</u></i> (American) Fam: Araliaceae",
-   "Dried rhizomes and roots of the plant <i><u>Rauwolfi a serpentina</u></i> Benth. Family: Apocynaceae",
-   "Dried transversely sliced roots of <i><u>Jateorhiza palmata</u></i> Fam: Menispermaceae",
-   "Liquorice consist of dried peeled or unpeeled root and stolon of <i><u>Glycyrrhiza glabra</u></i> Linn. Family: Leguminosae (Fabaceae)"
+   "Dried root and root stock of <i><u>Polygala senega</u></i> Fam: Polygalaceae",
+   "Liquorice consist of dried peeled or unpeeled root and stolon of <i><u>Glycyrrhiza glabra</u></i> Linn. Family: Leguminosae (Fabaceae)",
+   "Dried transversely sliced roots of <i><u>Jateorhiza palmata</u></i> Fam: Menispermaceae"
   ],
   "correct": 0,
   "hint": ""
@@ -485,9 +533,9 @@ const questionsBank = [
   "q": "Identify the sample:<br><img src='images/clean/rawwolfia.jpg' class='q-img' loading='lazy'>",
   "opts": [
    "Rauwolfia root",
+   "Senega Root",
    "Liquorice Root",
-   "Ginseng Root",
-   "Senega Root"
+   "Calumba Root"
   ],
   "correct": 0,
   "hint": ""
@@ -497,7 +545,7 @@ const questionsBank = [
   "q": "Origin of this sample:<br><img src='images/clean/rawwolfia.jpg' class='q-img' loading='lazy'>",
   "opts": [
    "Dried rhizomes and roots of the plant <i><u>Rauwolfi a serpentina</u></i> Benth. Family: Apocynaceae",
-   "Dried transversely sliced roots of <i><u>Jateorhiza palmata</u></i> Fam: Menispermaceae",
+   "Liquorice consist of dried peeled or unpeeled root and stolon of <i><u>Glycyrrhiza glabra</u></i> Linn. Family: Leguminosae (Fabaceae)",
    "Dried root and root stock of <i><u>Polygala senega</u></i> Fam: Polygalaceae",
    "Dried roots of <i><u>Panax ginseng</u></i> (Asian) And <i><u>Panax quinquefolius</u></i> (American) Fam: Araliaceae"
   ],
@@ -509,9 +557,9 @@ const questionsBank = [
   "q": "Identify the sample:<br><img src='images/clean/galls.jpg' class='q-img' loading='lazy'>",
   "opts": [
    "Aleppo Galls – Oak Galls",
-   "Lemon grass",
-   "Ginseng Root",
-   "Cascara bark"
+   "Quillaia Bark",
+   "Hyoscyamus herb",
+   "Agar"
   ],
   "correct": 0,
   "hint": ""
@@ -521,33 +569,9 @@ const questionsBank = [
   "q": "Origin of this sample:<br><img src='images/clean/galls.jpg' class='q-img' loading='lazy'>",
   "opts": [
    "Pathological outgrowth as a result of the deposition of the eggs of the gall-wasp <i><u>Alderia tinctoriae</u></i> (Fam. Cynipidae) on the young twigs of <i><u>Quercus infectoria</u></i> (Fagaceae). They are Collected before the escape of the insect and known as blue galls.",
-   "Dried aerial parts of <i><u>Ruta graveolens</u></i> Fam. Rutaceae",
-   "It is the dried stem bark of <i><u>Rhamnus purshiana</u></i> Family: Rhamnaceae",
-   "It’s the dried whole plant of <i><u>Catharanthus roseus</u></i> Family : Apocyanaceae"
-  ],
-  "correct": 0,
-  "hint": ""
- },
- {
-  "section": "part1",
-  "q": "Identify the sample:<br><img src='images/clean/galls2.jpg' class='q-img' loading='lazy'>",
-  "opts": [
-   "Aleppo Galls – Oak Galls",
-   "Cinchona bark",
-   "Lemon grass",
-   "Vinca Herb"
-  ],
-  "correct": 0,
-  "hint": ""
- },
- {
-  "section": "part2",
-  "q": "Origin of this sample:<br><img src='images/clean/galls2.jpg' class='q-img' loading='lazy'>",
-  "opts": [
-   "Pathological outgrowth as a result of the deposition of the eggs of the gall-wasp <i><u>Alderia tinctoriae</u></i> (Fam. Cynipidae) on the young twigs of <i><u>Quercus infectoria</u></i> (Fagaceae). They are Collected before the escape of the insect and known as blue galls.",
-   "It’s the dried whole plant of <i><u>Catharanthus roseus</u></i> Family : Apocyanaceae",
-   "It is the solid residue obtained by evaporating the juice which drains from the cut leaves of <i><u>Aloe vera</u></i> Family: Liliaceae",
-   "Dried aerial parts of <i><u>Thymus vulgaris</u></i> Fam. Labiateae"
+   "The dried stem bark of <i><u>Cinnamomum cassia</u></i> Family: Lauraceae.",
+   "The dried inner bark of the shoots of the coppiced trees of <i><u>Cinnamomum zeylanicum</u></i> (Fam. Lauraceae)",
+   "Dried aerial parts of <i><u>Datura stramonium</u></i> Fam. Solanaceae"
   ],
   "correct": 0,
   "hint": ""
@@ -558,8 +582,8 @@ const questionsBank = [
   "opts": [
    "Myrrh, Gummiresina Myrrha",
    "Asafoedita",
-   "Calumba Root",
-   "Galangal Rhizome"
+   "Datura herb",
+   "Ruta herb"
   ],
   "correct": 0,
   "hint": ""
@@ -570,8 +594,8 @@ const questionsBank = [
   "opts": [
    "An oleo-gum-resin obtained from the stems and branches of <i><u>Commiphora molmol</u></i>, Family: Burseraceae.",
    "It is the oleo-gum-resin obtained by incisions of living rhizomes and roots of <i><u>Ferula asafoedita</u></i>, Fam. Umbellifereae",
-   "The dried stem bark of <i><u>Cinnamomum cassia</u></i> Family: Lauraceae.",
-   "Dried Rhizome of <i><u>Alpinia galanga</u></i> Family: (Zingiberaceae)"
+   "It is the dried scraped or unscraped rhizome of <i><u>Zingiber officinale</u></i> Family: Zingiberaceae",
+   "Dried peeled rhizome of <i><u>Rheum palmatum</u></i> , <i><u>Rheum officinale</u></i> or other species of <i><u>Rheum</u></i> species except <i><u>Rheum raponticum</u></i> Family: Polygonaceae"
   ],
   "correct": 0,
   "hint": ""
@@ -582,8 +606,8 @@ const questionsBank = [
   "opts": [
    "Asafoedita",
    "Myrrh, Gummiresina Myrrha",
-   "Curcuma Rhizome",
-   "Liquorice Root"
+   "Galangal Rhizome",
+   "Lemon grass"
   ],
   "correct": 0,
   "hint": ""
@@ -594,8 +618,8 @@ const questionsBank = [
   "opts": [
    "It is the oleo-gum-resin obtained by incisions of living rhizomes and roots of <i><u>Ferula asafoedita</u></i>, Fam. Umbellifereae",
    "An oleo-gum-resin obtained from the stems and branches of <i><u>Commiphora molmol</u></i>, Family: Burseraceae.",
-   "It is the dried scraped or unscraped rhizome of <i><u>Zingiber officinale</u></i> Family: Zingiberaceae",
-   "Dried peeled rhizome of <i><u>Rheum palmatum</u></i> , <i><u>Rheum officinale</u></i> or other species of <i><u>Rheum</u></i> species except <i><u>Rheum raponticum</u></i> Family: Polygonaceae"
+   "Pathological outgrowth as a result of the deposition of the eggs of the gall-wasp <i><u>Alderia tinctoriae</u></i> (Fam. Cynipidae) on the young twigs of <i><u>Quercus infectoria</u></i> (Fagaceae). They are Collected before the escape of the insect and known as blue galls.",
+   "Dried Rhizome of <i><u>Alpinia galanga</u></i> Family: (Zingiberaceae)"
   ],
   "correct": 0,
   "hint": ""
@@ -606,8 +630,8 @@ const questionsBank = [
   "opts": [
    "Agar",
    "Gelatin",
-   "Galangal Rhizome",
-   "Lemon grass"
+   "Senega Root",
+   "Myrrh, Gummiresina Myrrha"
   ],
   "correct": 0,
   "hint": ""
@@ -618,8 +642,8 @@ const questionsBank = [
   "opts": [
    "It is the bleached and dried product obtained by concentrating a decoction made from various species of algae belonging to the class Rhodophyceae (red algae). Agar from Japan is made chiefly from species of <i><u>Gelidium</u></i>, especially <i><u>G. elegans</u></i> and <i><u>G. amansil</u></i>, Family: Gelidiaceae.",
    "It is the protein obtained by boiling the collagenous tissues of animals such as skin, tendons, ligaments and bones with water, evaporating the aqueous extract and drying the residue in air.",
-   "Pathological outgrowth as a result of the deposition of the eggs of the gall-wasp <i><u>Alderia tinctoriae</u></i> (Fam. Cynipidae) on the young twigs of <i><u>Quercus infectoria</u></i> (Fagaceae). They are Collected before the escape of the insect and known as blue galls.",
-   "Dried Rhizome of <i><u>Alpinia galanga</u></i> Family: (Zingiberaceae)"
+   "Liquorice consist of dried peeled or unpeeled root and stolon of <i><u>Glycyrrhiza glabra</u></i> Linn. Family: Leguminosae (Fabaceae)",
+   "Dried rhizomes and roots of the plant <i><u>Rauwolfi a serpentina</u></i> Benth. Family: Apocynaceae"
   ],
   "correct": 0,
   "hint": ""
@@ -630,8 +654,8 @@ const questionsBank = [
   "opts": [
    "Gelatin",
    "Agar",
-   "Senega Root",
-   "Myrrh, Gummiresina Myrrha"
+   "Ginger Rhizome",
+   "Vinca Herb"
   ],
   "correct": 0,
   "hint": ""
@@ -642,8 +666,8 @@ const questionsBank = [
   "opts": [
    "It is the protein obtained by boiling the collagenous tissues of animals such as skin, tendons, ligaments and bones with water, evaporating the aqueous extract and drying the residue in air.",
    "It is the bleached and dried product obtained by concentrating a decoction made from various species of algae belonging to the class Rhodophyceae (red algae). Agar from Japan is made chiefly from species of <i><u>Gelidium</u></i>, especially <i><u>G. elegans</u></i> and <i><u>G. amansil</u></i>, Family: Gelidiaceae.",
-   "Liquorice consist of dried peeled or unpeeled root and stolon of <i><u>Glycyrrhiza glabra</u></i> Linn. Family: Leguminosae (Fabaceae)",
-   "Dried rhizomes and roots of the plant <i><u>Rauwolfi a serpentina</u></i> Benth. Family: Apocynaceae"
+   "It consists of the prepared rhizomes of <i><u>Curcuma longa</u></i> (Long turmeric), or <i><u>Curcuma domestica</u></i> (Round turmeric). Family: Zingiberaceae.",
+   "Liquorice consist of dried peeled or unpeeled root and stolon of <i><u>Glycyrrhiza glabra</u></i> Linn. Family: Leguminosae (Fabaceae)"
   ],
   "correct": 0,
   "hint": ""
@@ -653,9 +677,9 @@ const questionsBank = [
   "q": "Identify the sample:<br><img src='images/clean/aloes.jpg' class='q-img' loading='lazy'>",
   "opts": [
    "Aloe",
-   "Gelatin",
-   "Aleppo Galls – Oak Galls",
-   "Rauwolfia root"
+   "Senega Root",
+   "Ruta herb",
+   "Asafoedita"
   ],
   "correct": 0,
   "hint": ""
@@ -665,9 +689,9 @@ const questionsBank = [
   "q": "Origin of this sample:<br><img src='images/clean/aloes.jpg' class='q-img' loading='lazy'>",
   "opts": [
    "It is the solid residue obtained by evaporating the juice which drains from the cut leaves of <i><u>Aloe vera</u></i> Family: Liliaceae",
-   "Liquorice consist of dried peeled or unpeeled root and stolon of <i><u>Glycyrrhiza glabra</u></i> Linn. Family: Leguminosae (Fabaceae)",
-   "It consists of the prepared rhizomes of <i><u>Curcuma longa</u></i> (Long turmeric), or <i><u>Curcuma domestica</u></i> (Round turmeric). Family: Zingiberaceae.",
-   "It is the bleached and dried product obtained by concentrating a decoction made from various species of algae belonging to the class Rhodophyceae (red algae). Agar from Japan is made chiefly from species of <i><u>Gelidium</u></i>, especially <i><u>G. elegans</u></i> and <i><u>G. amansil</u></i>, Family: Gelidiaceae."
+   "It is the oleo-gum-resin obtained by incisions of living rhizomes and roots of <i><u>Ferula asafoedita</u></i>, Fam. Umbellifereae",
+   "Dried rhizomes and roots of the plant <i><u>Rauwolfi a serpentina</u></i> Benth. Family: Apocynaceae",
+   "The dried inner bark of the shoots of the coppiced trees of <i><u>Cinnamomum zeylanicum</u></i> (Fam. Lauraceae)"
   ],
   "correct": 0,
   "hint": ""

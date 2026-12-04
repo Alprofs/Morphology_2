@@ -67,7 +67,9 @@ const plantsData = [
   "type": "Herbs",
   "family": "Labiatae",
   "origin": "It’s the dried over ground (aerial) parts of <i><u>Mentha piperita</u></i> (Linn.) Family : Labiatae.",
-  "imgs": []
+  "imgs": [
+   "mentha"
+  ]
  },
  {
   "key": "thyme",
@@ -136,7 +138,9 @@ const plantsData = [
   "type": "Rhizomes",
   "family": "Zingiberaceae",
   "origin": "It is the dried scraped or unscraped rhizome of <i><u>Zingiber officinale</u></i> Family: Zingiberaceae",
-  "imgs": []
+  "imgs": [
+   "ginger"
+  ]
  },
  {
   "key": "rhubarb",
@@ -165,7 +169,7 @@ const plantsData = [
   "family": "Zingiberaceae",
   "origin": "Dried Rhizome of <i><u>Alpinia galanga</u></i> Family: (Zingiberaceae)",
   "imgs": [
-   "galangal"
+   "galengal"
   ]
  },
  {
@@ -225,8 +229,7 @@ const plantsData = [
   "family": "Fagaceae",
   "origin": "Pathological outgrowth as a result of the deposition of the eggs of the gall-wasp <i><u>Alderia tinctoriae</u></i> (Fam. Cynipidae) on the young twigs of <i><u>Quercus infectoria</u></i> (Fagaceae). They are Collected before the escape of the insect and known as blue galls.",
   "imgs": [
-   "galls",
-   "galls2"
+   "galls"
   ]
  },
  {
@@ -362,7 +365,7 @@ const compareData = [
    "n": "Curcuma Rhizome"
   },
   "b": {
-   "k": "galangal",
+   "k": "galengal",
    "n": "Galangal Rhizome"
   },
   "lines": [
